@@ -1,0 +1,620 @@
+{
+  "project": "G10W1S_PCB_V3.5",
+  "sheet": "301de744aede035b",
+  "scope": "native single sheet",
+  "strict": true,
+  "firstRun": [
+    true,
+    []
+  ],
+  "afterCloseReopen": [
+    true,
+    []
+  ],
+  "passed": true,
+  "detail": [],
+  "pins": {
+    "pins": 535,
+    "assignedNetworks": 122,
+    "noNet": 43,
+    "schPcbMismatch": 0,
+    "componentPinInfoMapChangesFrom34": 0
+  },
+  "archiveSHA256": "0d451f20d4577c3c3d699dd15c9e9a236c238ba7ddf0cde63f7b359f19b1ade1",
+  "netSHA256": "b2f8f7eb597314b0ca0dd406775f67bc8e4b324c1ba951ecca976c4b4b063ca0",
+  "bomSHA256": "828e3a826c997aa075651c0f9360d656877083398999e5117f1dbaf0a13811ca",
+  "dnp": "R99",
+  "installed": 137,
+  "parts": [
+    {
+      "sku": "C1525",
+      "mpn": "CL05B104KO5NNNC",
+      "maker": "SAMSUNG(三星)",
+      "qty": 39,
+      "refs": [
+        "C2",
+        "C36",
+        "C37",
+        "C39",
+        "C93",
+        "C94",
+        "C95",
+        "C96",
+        "C97",
+        "C98",
+        "C99",
+        "C100",
+        "C101",
+        "C102",
+        "C103",
+        "C104",
+        "C105",
+        "C106",
+        "C107",
+        "C108",
+        "C109",
+        "C110",
+        "C112",
+        "C113",
+        "C116",
+        "C117",
+        "C127",
+        "C130",
+        "C135",
+        "C136",
+        "C137",
+        "C138",
+        "C139",
+        "C140",
+        "C141",
+        "C142",
+        "C143",
+        "C145",
+        "C149"
+      ],
+      "package": "0402",
+      "library": "C0402",
+      "board": "C0402"
+    },
+    {
+      "sku": "C15850",
+      "mpn": "CL21A106KAYNNNE",
+      "maker": "SAMSUNG(三星)",
+      "qty": 7,
+      "refs": [
+        "C3",
+        "C63",
+        "C147",
+        "PC4",
+        "PC5",
+        "PC19",
+        "PC20"
+      ],
+      "package": "0805",
+      "library": "C0805",
+      "board": "C0805"
+    },
+    {
+      "sku": "C70464",
+      "mpn": "CL05C220JB5NNNC",
+      "maker": "SAMSUNG(三星)",
+      "qty": 2,
+      "refs": [
+        "C111",
+        "C118"
+      ],
+      "package": "0402",
+      "library": "C0402",
+      "board": "C0402"
+    },
+    {
+      "sku": "C373381",
+      "mpn": "DE1E3RA102MA4BN01F",
+      "maker": "muRata(村田)",
+      "qty": 3,
+      "refs": [
+        "C114",
+        "C115",
+        "C119"
+      ],
+      "package": "插件,P=10mm",
+      "library": "CAP-TH_L7.0-W4.0-P10.00-D0.6",
+      "board": "CAP-TH_L7.0-W4.0-P10.00-D0.6",
+      "land": "LOCAL35 PTH D1.60 H1.10 P10.00 (mm); not stock pad"
+    },
+    {
+      "sku": "C77083",
+      "mpn": "GRM21BR71H105KA12L",
+      "maker": "muRata(村田)",
+      "qty": 1,
+      "refs": [
+        "C131"
+      ],
+      "package": "0805",
+      "library": "C0805",
+      "board": "C0805"
+    },
+    {
+      "sku": "C1589",
+      "mpn": "CL10B103KB8NNNC",
+      "maker": "SAMSUNG(三星)",
+      "qty": 1,
+      "refs": [
+        "C133"
+      ],
+      "package": "0603",
+      "library": "C0603",
+      "board": "C0603"
+    },
+    {
+      "sku": "C1664",
+      "mpn": "CL10C331JB8NNNC",
+      "maker": "SAMSUNG(三星)",
+      "qty": 1,
+      "refs": [
+        "C148"
+      ],
+      "package": "0603",
+      "library": "C0603",
+      "board": "C0603"
+    },
+    {
+      "sku": "C489144",
+      "mpn": "SS24FL",
+      "maker": "KEXIN(科信)",
+      "qty": 1,
+      "refs": [
+        "D2"
+      ],
+      "package": "SOD-123FL",
+      "library": "SOD-123_L2.6-W1.6-LS3.5-RD",
+      "board": "SOD-123_L2.6-W1.6-LS3.5-RD"
+    },
+    {
+      "sku": "C2985631",
+      "mpn": "SMF6.0CA",
+      "maker": "KUU",
+      "qty": 1,
+      "refs": [
+        "D3"
+      ],
+      "package": "SOD-123FL",
+      "library": "SOD-123FL_L2.8-W1.8-LS3.7-BI",
+      "board": "SOD-123FL_L2.8-W1.8-LS3.7-BI"
+    },
+    {
+      "sku": "C2904710",
+      "mpn": "G2401CE",
+      "maker": "Mentech(铭普光磁)",
+      "qty": 3,
+      "refs": [
+        "DXFRM1",
+        "DXFRM2",
+        "DXFRM3"
+      ],
+      "package": "SMD-24P,15.1x7.1mm",
+      "library": "SMD-24_L15.1-W7.1-P1.00-LS10.0-BL",
+      "board": "SMD-24_L15.1-W7.1-P1.00-LS10.0-BL",
+      "land": "LOCAL35 Mentech 0.64x1.78 P1.00 rows 9.42 (mm); not stock pad"
+    },
+    {
+      "sku": "C187609",
+      "mpn": "046702.5NRHF",
+      "maker": "Littelfuse(美国力特)",
+      "qty": 1,
+      "refs": [
+        "F1"
+      ],
+      "package": "0603",
+      "library": "F0603",
+      "board": "F0603"
+    },
+    {
+      "sku": "C380154",
+      "mpn": "MS0420-2R2M",
+      "maker": "COILMX(迈翔科技)",
+      "qty": 1,
+      "refs": [
+        "L1"
+      ],
+      "package": "SMD,4.8x4.2mm",
+      "library": "IND-SMD_L4.2-W4.2_MS0420-2R2M",
+      "board": "IND-SMD_L4.2-W4.2_MS0420-2R2M"
+    },
+    {
+      "sku": "C965816",
+      "mpn": "XL-2012SYGC",
+      "maker": "XINGLIGHT(成兴光)",
+      "qty": 7,
+      "refs": [
+        "LED1",
+        "LED2",
+        "LED3",
+        "LED4",
+        "LED5",
+        "LED6",
+        "LED8"
+      ],
+      "package": "0805",
+      "library": "LED0805-RD_GREEN",
+      "board": "LED0805-RD_GREEN"
+    },
+    {
+      "sku": "C706997",
+      "mpn": "X4611WV-02I-C40D28",
+      "maker": "XKB Connection(中国星坤)",
+      "qty": 1,
+      "refs": [
+        "P1"
+      ],
+      "package": "插件,P=2mm",
+      "library": "HDR-TH_2P-P2.00-V-M",
+      "board": "HDR-TH_2P-P2.00-V-M"
+    },
+    {
+      "sku": "C1591",
+      "mpn": "CL10B104KB8NNNC",
+      "maker": "SAMSUNG(三星)",
+      "qty": 2,
+      "refs": [
+        "PC3",
+        "PC15"
+      ],
+      "package": "0603",
+      "library": "C0603",
+      "board": "C0603"
+    },
+    {
+      "sku": "C501954",
+      "mpn": "TFM201610ALM-R47MTAA",
+      "maker": "TDK",
+      "qty": 1,
+      "refs": [
+        "PL1"
+      ],
+      "package": "0806",
+      "library": "IND-SMD_L2.0-W1.6",
+      "board": "IND-SMD_L2.0-W1.6"
+    },
+    {
+      "sku": "C705783",
+      "mpn": "RT0603BRD07562KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 2,
+      "refs": [
+        "PR23",
+        "R78"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C861231",
+      "mpn": "RT0603BRD07220KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 1,
+      "refs": [
+        "PR24"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C861148",
+      "mpn": "RT0603BRD07162KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 1,
+      "refs": [
+        "PR25"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C136964",
+      "mpn": "RT0603BRD0736KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 1,
+      "refs": [
+        "PR26"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C95204",
+      "mpn": "RT0603BRD0710KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 4,
+      "refs": [
+        "PR27",
+        "R90",
+        "R91",
+        "R92"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C2650334",
+      "mpn": "TPS62825DMQR",
+      "maker": "TI(德州仪器)",
+      "qty": 1,
+      "refs": [
+        "PU2"
+      ],
+      "package": "VSON-6(1.5x1.5)",
+      "library": "VSON-6_L1.5-W1.5-P0.50-TL",
+      "board": "VSON-6_L1.5-W1.5-P0.50-TL"
+    },
+    {
+      "sku": "C3662799",
+      "mpn": "TPS259470ARPWR",
+      "maker": "TI(德州仪器)",
+      "qty": 1,
+      "refs": [
+        "PU3"
+      ],
+      "package": "QFN-10(2x2)",
+      "library": "VQFN-10_L2.0-W2.0-P0.45-TL",
+      "board": "VQFN-10_L2.0-W2.0-P0.45-TL"
+    },
+    {
+      "sku": "C25133",
+      "mpn": "0402WGF750JTCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 12,
+      "refs": [
+        "R1",
+        "R3",
+        "R4",
+        "R81",
+        "R82",
+        "R83",
+        "R84",
+        "R85",
+        "R86",
+        "R87",
+        "R88",
+        "R89"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C25117",
+      "mpn": "0402WGF4700TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 7,
+      "refs": [
+        "R2",
+        "R9",
+        "R11",
+        "R12",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C25900",
+      "mpn": "0402WGF4701TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 6,
+      "refs": [
+        "R5",
+        "R13",
+        "R15",
+        "R19",
+        "R38",
+        "R76"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C11702",
+      "mpn": "0402WGF1001TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 7,
+      "refs": [
+        "R10",
+        "R93",
+        "R94",
+        "R95",
+        "R96",
+        "R97",
+        "R98"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C25867",
+      "mpn": "0402WGF1501TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 1,
+      "refs": [
+        "R72"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C25884",
+      "mpn": "0402WGF2491TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 1,
+      "refs": [
+        "R73"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C17168",
+      "mpn": "0402WGF0000TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 1,
+      "refs": [
+        "R75"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C25082",
+      "mpn": "0402WGF1500TCE",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 1,
+      "refs": [
+        "R77"
+      ],
+      "package": "0402",
+      "library": "R0402",
+      "board": "R0402"
+    },
+    {
+      "sku": "C861150",
+      "mpn": "RT0603BRD07165KL",
+      "maker": "YAGEO(国巨)",
+      "qty": 1,
+      "refs": [
+        "R79"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C705743",
+      "mpn": "RT0603BRD071K65L",
+      "maker": "YAGEO(国巨)",
+      "qty": 1,
+      "refs": [
+        "R80"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C25819",
+      "mpn": "0603WAF4702T5E",
+      "maker": "UNI-ROYAL(厚声)",
+      "qty": 2,
+      "refs": [
+        "R100",
+        "R101"
+      ],
+      "package": "0603",
+      "library": "R0603",
+      "board": "R0603"
+    },
+    {
+      "sku": "C2905954",
+      "mpn": "PZ200-1-08-Z",
+      "maker": "HCTL(华灿天禄)",
+      "qty": 3,
+      "refs": [
+        "RJ2",
+        "RJ3",
+        "RJ7"
+      ],
+      "package": "插件,P=2mm",
+      "library": "HDR-TH_8P-P2.00-V-M",
+      "board": "HDR-TH_8P-P2.00-V-M"
+    },
+    {
+      "sku": "C2760849",
+      "mpn": "RTL8367S-CG",
+      "maker": "REALTEK(瑞昱)",
+      "qty": 1,
+      "refs": [
+        "U4"
+      ],
+      "package": "LQFP-128(14x14)",
+      "library": "LQFP-128_L14.0-W14.0-P0.40-LS16.0-BL",
+      "board": "LQFP-128_L14.0-W14.0-P0.40-LS16.0-BL"
+    },
+    {
+      "sku": "C2861205",
+      "mpn": "TPS3703A4330DSER",
+      "maker": "TI(德州仪器)",
+      "qty": 1,
+      "refs": [
+        "U5"
+      ],
+      "package": "WSON-6(1.5x1.5)",
+      "library": "WSON-6_L1.5-W1.5-P0.50-TL",
+      "board": "WSON-6_L1.5-W1.5-P0.50-TL"
+    },
+    {
+      "sku": "C840093",
+      "mpn": "TPD4E1B06DCKR",
+      "maker": "TI(德州仪器)",
+      "qty": 6,
+      "refs": [
+        "U6",
+        "U7",
+        "U8",
+        "U9",
+        "U10",
+        "U11"
+      ],
+      "package": "SC-70-6",
+      "library": "SC-70-6_L2.2-W1.3-P0.65-LS2.1-BL",
+      "board": "SC-70-6_L2.2-W1.3-P0.65-LS2.1-BL"
+    },
+    {
+      "sku": "C2876185",
+      "mpn": "TPS3703A4110DSER",
+      "maker": "TI(德州仪器)",
+      "qty": 1,
+      "refs": [
+        "U12"
+      ],
+      "package": "WSON-6(1.5x1.5)",
+      "library": "WSON-6_L1.5-W1.5-P0.50-TL",
+      "board": "WSON-6_L1.5-W1.5-P0.50-TL"
+    },
+    {
+      "sku": "C10425",
+      "mpn": "SN74LVC1G17DCKR",
+      "maker": "TI(德州仪器)",
+      "qty": 1,
+      "refs": [
+        "U13"
+      ],
+      "package": "SC-70-5",
+      "library": "SC-70-5_L2.1-W1.3-P0.65-LS2.1-BR",
+      "board": "SC-70-5_L2.1-W1.3-P0.65-LS2.1-BR"
+    },
+    {
+      "sku": "C22468897",
+      "mpn": "AM25000315",
+      "maker": "TXC(晶技)",
+      "qty": 1,
+      "refs": [
+        "Y1"
+      ],
+      "package": "SMD3225-4P",
+      "library": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+      "board": "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+    }
+  ]
+}

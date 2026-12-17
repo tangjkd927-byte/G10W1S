@@ -1,0 +1,467 @@
+{
+  "current": {
+    "nearest_foreign_mm": {
+      "DXFRM1": [
+        0.1172762,
+        "DXFRM1.8",
+        "V276",
+        "$1N99"
+      ],
+      "DXFRM2": [
+        0.1244191,
+        "DXFRM2.5",
+        "V274",
+        "$1N155"
+      ],
+      "DXFRM3": [
+        0.1165,
+        "DXFRM3.6",
+        "L404.0@1",
+        "$1N127"
+      ],
+      "C114.1": [
+        0.2800016,
+        "C114.1",
+        "DXFRM1.1",
+        "$1N107"
+      ],
+      "C114.2": [
+        0.1491833,
+        "C114.2",
+        "L489.0@18",
+        "$1N25"
+      ],
+      "C115.1": [
+        0.2009602,
+        "C115.1",
+        "V253",
+        "$1N150"
+      ],
+      "C115.2": [
+        0.6800016,
+        "C115.2",
+        "DXFRM2.24",
+        "M2D"
+      ],
+      "C119.1": [
+        0.2731336,
+        "C119.1",
+        "V146",
+        "AVDDH"
+      ],
+      "C119.2": [
+        1.3300016,
+        "C119.2",
+        "DXFRM3.13",
+        "$1N16"
+      ]
+    },
+    "under_4mil": [],
+    "via_land_contacts": [
+      [
+        "DXFRM1.7",
+        "V276"
+      ],
+      [
+        "DXFRM1.10",
+        "V275"
+      ],
+      [
+        "DXFRM2.4",
+        "V274"
+      ]
+    ],
+    "keepout_min_mm_and_count_inside": {
+      "DXFRM1": [
+        0.19,
+        0
+      ],
+      "DXFRM2": [
+        0.19,
+        0
+      ],
+      "DXFRM3": [
+        0.17,
+        0
+      ]
+    }
+  },
+  "library": {
+    "nearest_foreign_mm": {
+      "DXFRM1": [
+        -0.0642756,
+        "DXFRM1.3",
+        "V213",
+        "P3_DN"
+      ],
+      "DXFRM2": [
+        0.0432871,
+        "DXFRM2.10",
+        "L334.2@1",
+        "P2_BP"
+      ],
+      "DXFRM3": [
+        -0.0532,
+        "DXFRM3.4",
+        "V272",
+        "GND"
+      ],
+      "C114.1": [
+        0.18,
+        "C114.1",
+        "DXFRM1.1",
+        "$1N107"
+      ],
+      "C114.2": [
+        0.0491817,
+        "C114.2",
+        "L489.0@18",
+        "$1N25"
+      ],
+      "C115.1": [
+        0.1009586,
+        "C115.1",
+        "V253",
+        "$1N150"
+      ],
+      "C115.2": [
+        0.58,
+        "C115.2",
+        "DXFRM2.24",
+        "M2D"
+      ],
+      "C119.1": [
+        0.173132,
+        "C119.1",
+        "V146",
+        "AVDDH"
+      ],
+      "C119.2": [
+        1.23,
+        "C119.2",
+        "DXFRM3.13",
+        "$1N16"
+      ]
+    },
+    "under_4mil": [
+      [
+        -0.0642756,
+        "DXFRM1.3",
+        "V213",
+        "P3_DN"
+      ],
+      [
+        -0.0532,
+        "DXFRM3.4",
+        "V272",
+        "GND"
+      ],
+      [
+        0.0027126,
+        "DXFRM1.11",
+        "V267",
+        "GND"
+      ],
+      [
+        0.0027126,
+        "DXFRM1.12",
+        "V267",
+        "GND"
+      ],
+      [
+        0.0027126,
+        "DXFRM1.7",
+        "V208",
+        "P3_CP"
+      ],
+      [
+        0.0432871,
+        "DXFRM2.10",
+        "L334.2@1",
+        "P2_BP"
+      ],
+      [
+        0.0475987,
+        "DXFRM3.5",
+        "V255",
+        "$1N131"
+      ],
+      [
+        0.0491817,
+        "C114.2",
+        "L489.0@18",
+        "$1N25"
+      ],
+      [
+        0.0645003,
+        "DXFRM1.3",
+        "L312.0@1",
+        "P3_DN"
+      ],
+      [
+        0.0968,
+        "DXFRM3.1",
+        "V265",
+        "GND"
+      ],
+      [
+        0.1009586,
+        "C115.1",
+        "V253",
+        "$1N150"
+      ]
+    ],
+    "via_land_contacts": [
+      [
+        "DXFRM1.7",
+        "V276"
+      ],
+      [
+        "DXFRM1.9",
+        "V206"
+      ],
+      [
+        "DXFRM1.10",
+        "V275"
+      ],
+      [
+        "DXFRM2.2",
+        "V214"
+      ],
+      [
+        "DXFRM2.4",
+        "V274"
+      ],
+      [
+        "DXFRM3.4",
+        "V255"
+      ],
+      [
+        "DXFRM3.10",
+        "V249"
+      ]
+    ],
+    "keepout_min_mm_and_count_inside": {
+      "DXFRM1": [
+        -0.03,
+        24
+      ],
+      "DXFRM2": [
+        -0.03,
+        24
+      ],
+      "DXFRM3": [
+        -0.05,
+        24
+      ]
+    }
+  },
+  "vias": {
+    "via_count": 47,
+    "land_count": 50,
+    "hole_touches": 47,
+    "center_in_land": 44,
+    "counts": {
+      "split_power": 1,
+      "split_signal": 16,
+      "last_drill_power": 29,
+      "remaining_drill": 1
+    },
+    "single_deletion": {
+      "V25": "split_power",
+      "V33": "split_signal",
+      "V34": "split_signal",
+      "V38": "last_drill_power",
+      "V39": "last_drill_power",
+      "V50": "split_signal",
+      "V51": "split_signal",
+      "V53": "split_signal",
+      "V86": "last_drill_power",
+      "V95": "split_signal",
+      "V101": "split_signal",
+      "V103": "split_signal",
+      "V105": "split_signal",
+      "V107": "remaining_drill",
+      "V108": "last_drill_power",
+      "V110": "last_drill_power",
+      "V111": "last_drill_power",
+      "V116": "last_drill_power",
+      "V118": "last_drill_power",
+      "V122": "last_drill_power",
+      "V123": "last_drill_power",
+      "V126": "last_drill_power",
+      "V127": "last_drill_power",
+      "V128": "last_drill_power",
+      "V129": "last_drill_power",
+      "V132": "last_drill_power",
+      "V137": "last_drill_power",
+      "V139": "last_drill_power",
+      "V140": "last_drill_power",
+      "V142": "last_drill_power",
+      "V143": "last_drill_power",
+      "V148": "last_drill_power",
+      "V149": "last_drill_power",
+      "V150": "last_drill_power",
+      "V152": "last_drill_power",
+      "V153": "last_drill_power",
+      "V154": "last_drill_power",
+      "V155": "last_drill_power",
+      "V157": "last_drill_power",
+      "V177": "last_drill_power",
+      "V189": "split_signal",
+      "V194": "split_signal",
+      "V196": "split_signal",
+      "V198": "split_signal",
+      "V274": "split_signal",
+      "V275": "split_signal",
+      "V276": "split_signal"
+    },
+    "center_to_land_mm": {
+      "V25": {
+        "C100.1": 0.080569
+      },
+      "V33": {
+        "R76.1": 0
+      },
+      "V34": {
+        "R77.1": 0
+      },
+      "V38": {
+        "C130.1": 0
+      },
+      "V39": {
+        "C130.2": 0
+      },
+      "V50": {
+        "L1.1": 0
+      },
+      "V51": {
+        "C131.2": 0.073567,
+        "PR23.1": 0
+      },
+      "V53": {
+        "Y1.3": 0
+      },
+      "V86": {
+        "C127.2": 0
+      },
+      "V95": {
+        "LED8.2": 0
+      },
+      "V101": {
+        "R90.2": 0.004888
+      },
+      "V103": {
+        "R91.2": 0
+      },
+      "V105": {
+        "R92.2": 0
+      },
+      "V107": {
+        "C100.1": 0
+      },
+      "V108": {
+        "C100.2": 0
+      },
+      "V110": {
+        "C104.1": 0
+      },
+      "V111": {
+        "C104.2": 0
+      },
+      "V116": {
+        "C111.2": 0
+      },
+      "V118": {
+        "C113.2": 0
+      },
+      "V122": {
+        "C145.1": 0
+      },
+      "V123": {
+        "C145.2": 0
+      },
+      "V126": {
+        "C3.1": 0
+      },
+      "V127": {
+        "C3.2": 0
+      },
+      "V128": {
+        "C63.1": 0
+      },
+      "V129": {
+        "C63.2": 0
+      },
+      "V132": {
+        "C95.1": 0
+      },
+      "V137": {
+        "C99.1": 0
+      },
+      "V139": {
+        "L1.2": 0
+      },
+      "V140": {
+        "LED6.2": 0
+      },
+      "V142": {
+        "PC3.2": 0
+      },
+      "V143": {
+        "PR24.2": 0
+      },
+      "V148": {
+        "R80.2": 0
+      },
+      "V149": {
+        "R90.1": 0
+      },
+      "V150": {
+        "R91.1": 0
+      },
+      "V152": {
+        "C149.2": 0
+      },
+      "V153": {
+        "C149.1": 0
+      },
+      "V154": {
+        "Y1.2": 0
+      },
+      "V155": {
+        "Y1.4": 0
+      },
+      "V157": {
+        "R38.1": 0
+      },
+      "V177": {
+        "R93.2": 0
+      },
+      "V189": {
+        "R38.2": 0
+      },
+      "V194": {
+        "R15.2": 0
+      },
+      "V196": {
+        "LED3.2": 0
+      },
+      "V198": {
+        "R72.1": 0
+      },
+      "V274": {
+        "DXFRM2.4": 0.032381
+      },
+      "V275": {
+        "DXFRM1.10": 0,
+        "C36.1": 0
+      },
+      "V276": {
+        "DXFRM1.7": 0.039524,
+        "C135.1": 0
+      }
+    }
+  },
+  "note": "V3.4 and V3.5 use identical copper lands and vias. Capacitor PTH diameter V3.5 1.10 mm. Library option is hypothetical, not for manufacture."
+}

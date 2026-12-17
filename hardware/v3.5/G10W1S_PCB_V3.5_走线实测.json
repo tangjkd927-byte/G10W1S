@@ -1,0 +1,630 @@
+{
+  "min_excluding_planes_mm": [
+    0.10368707161103291,
+    "63b98fa92189c7bb",
+    "ba17a84461f1f63d"
+  ],
+  "pairs": {
+    "P2_A": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "3": [
+          5.0
+        ],
+        "4": [
+          5.0
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P2_AN": 3,
+        "P2_AP": 3
+      },
+      "min_edge_gap_mil": 7.083,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P2_B": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "4": [
+          5.0
+        ],
+        "6": [
+          5.5
+        ],
+        "3": [
+          5.0
+        ]
+      },
+      "via_count": {
+        "P2_BP": 2,
+        "P2_BN": 3
+      },
+      "min_edge_gap_mil": 7.2047,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P2_C": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P2_CN": 1,
+        "P2_CP": 1
+      },
+      "min_edge_gap_mil": 8.6951,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P2_D": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P2_DP": 1,
+        "P2_DN": 1
+      },
+      "min_edge_gap_mil": 10.248,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P3_A": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P3_AN": 1,
+        "P3_AP": 1
+      },
+      "min_edge_gap_mil": 7.8627,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P3_B": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P3_BN": 1,
+        "P3_BP": 1
+      },
+      "min_edge_gap_mil": 8.9762,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P3_C": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P3_CN": 1,
+        "P3_CP": 1
+      },
+      "min_edge_gap_mil": 7.3058,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P3_D": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "4": [
+          5.0
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P3_DP": 2,
+        "P3_DN": 2
+      },
+      "min_edge_gap_mil": 9.8544,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P4_A": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P4_AP": 1,
+        "P4_AN": 1
+      },
+      "min_edge_gap_mil": 9.4606,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P4_B": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P4_BP": 1,
+        "P4_BN": 1
+      },
+      "min_edge_gap_mil": 9.4606,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P4_C": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P4_CN": 1,
+        "P4_CP": 1
+      },
+      "min_edge_gap_mil": 9.5329,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "P4_D": {
+      "widths_mil": {
+        "1": [
+          5.5
+        ],
+        "6": [
+          5.5
+        ]
+      },
+      "via_count": {
+        "P4_DN": 1,
+        "P4_DP": 1
+      },
+      "min_edge_gap_mil": 9.533,
+      "parallel_sections_layer_widths_gap_mil_length_mm": []
+    },
+    "RJ2_A": {
+      "widths_mil": {
+        "1": [
+          8.5
+        ],
+        "4": [
+          7.0,
+          8.25
+        ]
+      },
+      "via_count": {
+        "$1N32": 1,
+        "$1N31": 1
+      },
+      "min_edge_gap_mil": 6.5046,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          4,
+          8.25,
+          8.25,
+          6.711,
+          6.156
+        ],
+        [
+          4,
+          8.25,
+          8.25,
+          6.783,
+          0.70711
+        ],
+        [
+          4,
+          8.25,
+          8.25,
+          6.711,
+          7.95
+        ],
+        [
+          4,
+          8.25,
+          8.25,
+          6.505,
+          2.29102
+        ]
+      ]
+    },
+    "RJ2_B": {
+      "widths_mil": {
+        "1": [
+          8.5
+        ],
+        "3": [
+          7.0,
+          8.25
+        ]
+      },
+      "via_count": {
+        "$1N29": 1,
+        "$1N30": 1
+      },
+      "min_edge_gap_mil": 6.5046,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          3,
+          8.25,
+          8.25,
+          6.711,
+          11.6
+        ],
+        [
+          3,
+          8.25,
+          8.25,
+          6.505,
+          0.5374
+        ]
+      ]
+    },
+    "RJ2_C": {
+      "widths_mil": {
+        "1": [
+          8.5
+        ],
+        "2": [
+          7.0,
+          8.5,
+          9.0
+        ]
+      },
+      "via_count": {
+        "$1N28": 1,
+        "$1N27": 1
+      },
+      "min_edge_gap_mil": 6.2107,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          2,
+          8.5,
+          8.5,
+          6.533,
+          5.51543
+        ],
+        [
+          2,
+          8.5,
+          8.5,
+          6.461,
+          7.535
+        ],
+        [
+          2,
+          9.0,
+          9.0,
+          6.59,
+          1.20632
+        ]
+      ]
+    },
+    "RJ2_D": {
+      "widths_mil": {
+        "1": [
+          8.5
+        ],
+        "5": [
+          7.0,
+          8.5,
+          9.0
+        ]
+      },
+      "via_count": {
+        "$1N25": 1,
+        "$1N26": 1
+      },
+      "min_edge_gap_mil": 6.2106,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          5,
+          8.5,
+          8.5,
+          6.533,
+          5.30895
+        ],
+        [
+          5,
+          8.5,
+          8.5,
+          6.461,
+          2.547
+        ],
+        [
+          5,
+          8.5,
+          8.5,
+          6.533,
+          4.16486
+        ],
+        [
+          5,
+          8.5,
+          8.5,
+          6.461,
+          1.982
+        ],
+        [
+          5,
+          9.0,
+          9.0,
+          6.59,
+          0.68307
+        ]
+      ]
+    },
+    "RJ3_A": {
+      "widths_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N41": 0,
+        "$1N42": 0
+      },
+      "min_edge_gap_mil": 5.2106,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.227,
+          2.92035
+        ],
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          1.059
+        ],
+        [
+          1,
+          9.75,
+          9.75,
+          5.283,
+          1.05359
+        ]
+      ]
+    },
+    "RJ3_B": {
+      "widths_mil": {
+        "4": [
+          7.0,
+          8.25,
+          8.75,
+          9.0
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "via_count": {
+        "$1N44": 1,
+        "$1N43": 1
+      },
+      "min_edge_gap_mil": 6.3356,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          4,
+          8.25,
+          8.25,
+          6.711,
+          4.83
+        ],
+        [
+          4,
+          8.75,
+          8.75,
+          6.84,
+          0.98995
+        ],
+        [
+          4,
+          8.25,
+          8.25,
+          6.711,
+          1.03
+        ],
+        [
+          4,
+          9.0,
+          9.0,
+          8.26,
+          0.18385
+        ]
+      ]
+    },
+    "RJ3_C": {
+      "widths_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N45": 0,
+        "$1N46": 0
+      },
+      "min_edge_gap_mil": 5.2106,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          2.314
+        ],
+        [
+          1,
+          9.75,
+          9.75,
+          5.283,
+          1.99404
+        ]
+      ]
+    },
+    "RJ3_D": {
+      "widths_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N47": 0,
+        "$1N48": 0
+      },
+      "min_edge_gap_mil": 5.1159,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.116,
+          1.85403
+        ],
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          4.648
+        ],
+        [
+          1,
+          9.75,
+          9.75,
+          5.283,
+          1.08894
+        ]
+      ]
+    },
+    "RJ7_A": {
+      "widths_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N15": 0,
+        "$1N16": 0
+      },
+      "min_edge_gap_mil": 5.2107,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          2.32
+        ]
+      ]
+    },
+    "RJ7_B": {
+      "widths_mil": {
+        "3": [
+          6.0,
+          7.0,
+          8.5
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "via_count": {
+        "$1N13": 1,
+        "$1N14": 1
+      },
+      "min_edge_gap_mil": 6.8543,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          3,
+          8.5,
+          8.5,
+          6.854,
+          1.81
+        ]
+      ]
+    },
+    "RJ7_C": {
+      "widths_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N12": 0,
+        "$1N11": 0
+      },
+      "min_edge_gap_mil": 5.2107,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          2.32
+        ]
+      ]
+    },
+    "RJ7_D": {
+      "widths_mil": {
+        "1": [
+          7.0,
+          8.5,
+          9.75
+        ]
+      },
+      "via_count": {
+        "$1N10": 0,
+        "$1N9": 0
+      },
+      "min_edge_gap_mil": 5.2106,
+      "parallel_sections_layer_widths_gap_mil_length_mm": [
+        [
+          1,
+          9.75,
+          9.75,
+          5.211,
+          2.38
+        ]
+      ]
+    }
+  }
+}

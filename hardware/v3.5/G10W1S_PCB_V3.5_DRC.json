@@ -1,0 +1,13 @@
+{
+  "project": "G10W1S_PCB_V3.5",
+  "pcbUuid": "693adcd27d841cbf",
+  "strict": true,
+  "rebuiltPours": 4,
+  "initialDetails": [],
+  "afterSaveAndReopen": true,
+  "passed": true,
+  "errors": [],
+  "exportSHA256": "0d451f20d4577c3c3d699dd15c9e9a236c238ba7ddf0cde63f7b359f19b1ade1",
+  "gerberSHA256": "3845198f84e8d898edf739184f6a19d8cd45879b7ee7a55957e06dbf606d5fd5",
+  "scope": "single board only"
+}

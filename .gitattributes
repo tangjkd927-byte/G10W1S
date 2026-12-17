@@ -1,0 +1,10 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.epro2 binary
+*.zip binary
+*.eprj2 binary
+*_BOM.csv binary
+# Archive files must remain byte-identical to SHA256.txt, including on Windows.
+hardware/v3.5/** -text whitespace=cr-at-eol

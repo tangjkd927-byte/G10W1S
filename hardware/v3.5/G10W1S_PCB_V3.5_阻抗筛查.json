@@ -1,0 +1,277 @@
+{
+  "method": "Isolated uniform coplanar strips, rectangular Cu, odd mode. Dk 4.4; external mask Dk 3.8. Depth 0/6/11.7mil. Actual cuts, 0.28/0.21mil base meshes. Not a channel model or fab limit.",
+  "total_mm": 90.97990999999996,
+  "outside_90_110_mm": 0,
+  "list": [
+    {
+      "pair": "RJ2_A",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.711,
+      "length_mm": 6.156,
+      "coarse_ohm": 101.07,
+      "fine_ohm": 101.29
+    },
+    {
+      "pair": "RJ2_A",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.783,
+      "length_mm": 0.70711,
+      "coarse_ohm": 101.45,
+      "fine_ohm": 101.66
+    },
+    {
+      "pair": "RJ2_A",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.711,
+      "length_mm": 7.95,
+      "coarse_ohm": 101.07,
+      "fine_ohm": 101.29
+    },
+    {
+      "pair": "RJ2_A",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.505,
+      "length_mm": 2.29102,
+      "coarse_ohm": 100.01,
+      "fine_ohm": 100.23
+    },
+    {
+      "pair": "RJ2_B",
+      "layer": 3,
+      "width_mil": 8.25,
+      "gap_mil": 6.711,
+      "length_mm": 11.6,
+      "coarse_ohm": 101.07,
+      "fine_ohm": 101.29
+    },
+    {
+      "pair": "RJ2_B",
+      "layer": 3,
+      "width_mil": 8.25,
+      "gap_mil": 6.505,
+      "length_mm": 0.5374,
+      "coarse_ohm": 100.01,
+      "fine_ohm": 100.23
+    },
+    {
+      "pair": "RJ2_C",
+      "layer": 2,
+      "width_mil": 8.5,
+      "gap_mil": 6.533,
+      "length_mm": 5.51543,
+      "coarse_ohm": 102.74,
+      "fine_ohm": 102.96
+    },
+    {
+      "pair": "RJ2_C",
+      "layer": 2,
+      "width_mil": 8.5,
+      "gap_mil": 6.461,
+      "length_mm": 7.535,
+      "coarse_ohm": 102.35,
+      "fine_ohm": 102.57
+    },
+    {
+      "pair": "RJ2_C",
+      "layer": 2,
+      "width_mil": 9,
+      "gap_mil": 6.59,
+      "length_mm": 1.20632,
+      "coarse_ohm": 101.8,
+      "fine_ohm": 102.01
+    },
+    {
+      "pair": "RJ2_D",
+      "layer": 5,
+      "width_mil": 8.5,
+      "gap_mil": 6.533,
+      "length_mm": 5.30895,
+      "coarse_ohm": 102.74,
+      "fine_ohm": 102.96
+    },
+    {
+      "pair": "RJ2_D",
+      "layer": 5,
+      "width_mil": 8.5,
+      "gap_mil": 6.461,
+      "length_mm": 2.547,
+      "coarse_ohm": 102.35,
+      "fine_ohm": 102.57
+    },
+    {
+      "pair": "RJ2_D",
+      "layer": 5,
+      "width_mil": 8.5,
+      "gap_mil": 6.533,
+      "length_mm": 4.16486,
+      "coarse_ohm": 102.74,
+      "fine_ohm": 102.96
+    },
+    {
+      "pair": "RJ2_D",
+      "layer": 5,
+      "width_mil": 8.5,
+      "gap_mil": 6.461,
+      "length_mm": 1.982,
+      "coarse_ohm": 102.35,
+      "fine_ohm": 102.57
+    },
+    {
+      "pair": "RJ2_D",
+      "layer": 5,
+      "width_mil": 9,
+      "gap_mil": 6.59,
+      "length_mm": 0.68307,
+      "coarse_ohm": 101.8,
+      "fine_ohm": 102.01
+    },
+    {
+      "pair": "RJ3_A",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.227,
+      "length_mm": 2.92035,
+      "coarse_ohm": 100.28,
+      "fine_ohm": 100.44
+    },
+    {
+      "pair": "RJ3_A",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 1.059,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    },
+    {
+      "pair": "RJ3_A",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.283,
+      "length_mm": 1.05359,
+      "coarse_ohm": 100.68,
+      "fine_ohm": 100.84
+    },
+    {
+      "pair": "RJ3_B",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.711,
+      "length_mm": 4.83,
+      "coarse_ohm": 101.07,
+      "fine_ohm": 101.29
+    },
+    {
+      "pair": "RJ3_B",
+      "layer": 4,
+      "width_mil": 8.75,
+      "gap_mil": 6.84,
+      "length_mm": 0.98995,
+      "coarse_ohm": 100.37,
+      "fine_ohm": 100.57
+    },
+    {
+      "pair": "RJ3_B",
+      "layer": 4,
+      "width_mil": 8.25,
+      "gap_mil": 6.711,
+      "length_mm": 1.03,
+      "coarse_ohm": 101.07,
+      "fine_ohm": 101.29
+    },
+    {
+      "pair": "RJ3_B",
+      "layer": 4,
+      "width_mil": 9,
+      "gap_mil": 8.26,
+      "length_mm": 0.18385,
+      "coarse_ohm": 106.28,
+      "fine_ohm": 106.48
+    },
+    {
+      "pair": "RJ3_C",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 2.314,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    },
+    {
+      "pair": "RJ3_C",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.283,
+      "length_mm": 1.99404,
+      "coarse_ohm": 100.68,
+      "fine_ohm": 100.84
+    },
+    {
+      "pair": "RJ3_D",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.116,
+      "length_mm": 1.85403,
+      "coarse_ohm": 99.49,
+      "fine_ohm": 99.65
+    },
+    {
+      "pair": "RJ3_D",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 4.648,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    },
+    {
+      "pair": "RJ3_D",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.283,
+      "length_mm": 1.08894,
+      "coarse_ohm": 100.68,
+      "fine_ohm": 100.84
+    },
+    {
+      "pair": "RJ7_A",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 2.32,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    },
+    {
+      "pair": "RJ7_B",
+      "layer": 3,
+      "width_mil": 8.5,
+      "gap_mil": 6.854,
+      "length_mm": 1.81,
+      "coarse_ohm": 101.11,
+      "fine_ohm": 101.32
+    },
+    {
+      "pair": "RJ7_C",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 2.32,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    },
+    {
+      "pair": "RJ7_D",
+      "layer": 1,
+      "width_mil": 9.75,
+      "gap_mil": 5.211,
+      "length_mm": 2.38,
+      "coarse_ohm": 100.17,
+      "fine_ohm": 100.33
+    }
+  ]
+}
