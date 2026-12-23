@@ -1,0 +1,334 @@
+{
+  "archive_sha256": "c4dd273943c208183c23ca1b43748aa4a3a1f76bd7f7d67332d4f5129e92e07d",
+  "gerber_sha256": "91aef7d06edea2d00fb2ace4e22675ae0b27eb4495432b357eeb2112bf5ad489",
+  "copper": {
+    "GTL": {
+      "islands": 325,
+      "copper_area_mm2": 301.156987,
+      "minimum_different_net_gap_mm": [
+        0.1034984,
+        "VCORE_1V1",
+        "EN_BUCK"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10349842,
+          "EN_BUCK",
+          "VCORE_1V1",
+          "178290c8d4bec2cf",
+          "6187b7b0656e35d8"
+        ],
+        "pairs_below_4mil": []
+      }
+    },
+    "G1": {
+      "islands": 216,
+      "copper_area_mm2": 875.051663,
+      "plane_net": "GND",
+      "count_vias_to_plane_less_than_0_10mm": 0,
+      "count_vias_to_plane_less_than_4mil": 0,
+      "minimum_different_net_gap_mm": [
+        0.1031365,
+        "P3_DN",
+        "GND"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10313471,
+          "GND",
+          "P2_DN",
+          "Copper",
+          "4ec355d1fe24d0e6"
+        ],
+        "pairs_below_4mil": []
+      },
+      "via_to_plane_mm_net_via_CAM_xy": [
+        0.1031347,
+        "P2_DN",
+        "4ec355d1fe24d0e6",
+        [
+          29.9506,
+          22.14546
+        ]
+      ]
+    },
+    "G2": {
+      "islands": 243,
+      "copper_area_mm2": 794.360589,
+      "plane_net": "AVDDH",
+      "count_vias_to_plane_less_than_0_10mm": 0,
+      "count_vias_to_plane_less_than_4mil": 0,
+      "minimum_different_net_gap_mm": [
+        0.1031317,
+        "GND",
+        "AVDDH"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10313104,
+          "AVDDH",
+          "GND",
+          "Copper",
+          "bbccb361ee660561"
+        ],
+        "pairs_below_4mil": []
+      },
+      "via_to_plane_mm_net_via_CAM_xy": [
+        0.103131,
+        "GND",
+        "bbccb361ee660561",
+        [
+          29.2896,
+          18.62847
+        ]
+      ]
+    },
+    "G3": {
+      "islands": 259,
+      "copper_area_mm2": 612.174437,
+      "plane_net": "VCORE_1V1",
+      "count_vias_to_plane_less_than_0_10mm": 0,
+      "count_vias_to_plane_less_than_4mil": 0,
+      "minimum_different_net_gap_mm": [
+        0.1031317,
+        "GND",
+        "VCORE_1V1"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10313104,
+          "VCORE_1V1",
+          "GND",
+          "Copper",
+          "bbccb361ee660561"
+        ],
+        "pairs_below_4mil": []
+      },
+      "via_to_plane_mm_net_via_CAM_xy": [
+        0.103131,
+        "GND",
+        "bbccb361ee660561",
+        [
+          29.2896,
+          18.62847
+        ]
+      ]
+    },
+    "G4": {
+      "islands": 216,
+      "copper_area_mm2": 876.691597,
+      "plane_net": "GND",
+      "count_vias_to_plane_less_than_0_10mm": 0,
+      "count_vias_to_plane_less_than_4mil": 0,
+      "minimum_different_net_gap_mm": [
+        0.1031365,
+        "P3_DN",
+        "GND"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10313471,
+          "GND",
+          "P2_DN",
+          "Copper",
+          "4ec355d1fe24d0e6"
+        ],
+        "pairs_below_4mil": []
+      },
+      "via_to_plane_mm_net_via_CAM_xy": [
+        0.1031347,
+        "P2_DN",
+        "4ec355d1fe24d0e6",
+        [
+          29.9506,
+          22.14546
+        ]
+      ]
+    },
+    "GBL": {
+      "islands": 297,
+      "copper_area_mm2": 270.545724,
+      "minimum_different_net_gap_mm": [
+        0.1034961,
+        "P2_AN",
+        "GND"
+      ],
+      "aperture_check": {
+        "min_pre_drill_mm_nets_objects": [
+          0.10349606,
+          "GND",
+          "P2_AN",
+          "32fa5f375091cf34",
+          "d10740a1e0c7ad12"
+        ],
+        "pairs_below_4mil": []
+      }
+    }
+  },
+  "physical_groups": 165,
+  "plated_walls": 296,
+  "NPTH": 3,
+  "pads": 535,
+  "NC": 43,
+  "named_nets": 122,
+  "opens": [],
+  "shorts": [],
+  "orphan_groups": [],
+  "object_net_mismatches": [],
+  "isolation_xy_mm_layers": {
+    "RJ2/RJ3": {
+      "same": [
+        1.571144,
+        4,
+        4
+      ],
+      "cross": [
+        1.571144,
+        4,
+        1
+      ]
+    },
+    "RJ2/RJ7": {
+      "same": [
+        3.64366,
+        1,
+        1
+      ],
+      "cross": [
+        3.64366,
+        1,
+        2
+      ]
+    },
+    "RJ2/system": {
+      "same": [
+        4.133272,
+        5,
+        5
+      ],
+      "cross": [
+        4.133272,
+        5,
+        2
+      ]
+    },
+    "RJ3/RJ7": {
+      "same": [
+        23.528722,
+        1,
+        1
+      ],
+      "cross": [
+        23.528722,
+        1,
+        2
+      ]
+    },
+    "RJ3/system": {
+      "same": [
+        2.323565,
+        6,
+        6
+      ],
+      "cross": [
+        1.808139,
+        1,
+        6
+      ]
+    },
+    "RJ7/system": {
+      "same": [
+        2.856057,
+        2,
+        2
+      ],
+      "cross": [
+        2.856057,
+        1,
+        2
+      ]
+    }
+  },
+  "layers_requiring_spacing_review_4_mil": [],
+  "track_stubs_wholly_within_own_hole": [
+    [
+      "GTL",
+      "902ea1994d1e2836",
+      "cafa475acd08baeb",
+      "V5_F"
+    ],
+    [
+      "GTL",
+      "bb4d13282d991c6e",
+      "4133a4b73c6e4a73",
+      "GND"
+    ],
+    [
+      "GTL",
+      "766d11b9b4daf404",
+      "92555f5583a5310f",
+      "AVDDH"
+    ],
+    [
+      "GTL",
+      "21555eb3fa3613e3",
+      "acaa2de8bfa20c3d",
+      "AVDDH"
+    ],
+    [
+      "GTL",
+      "d90f006c5719ff51",
+      "12a5b3ee2abd95c7",
+      "$1N53"
+    ],
+    [
+      "GTL",
+      "0efeef786a52e1c7",
+      "1fb9048998102fa6",
+      "P3_DP"
+    ],
+    [
+      "GTL",
+      "ad8aa58f36842dc2",
+      "3a29ad28b31b6615",
+      "AVDDH"
+    ],
+    [
+      "G1",
+      "8e9b35ab29140080",
+      "RJ2.4",
+      "$1N28"
+    ],
+    [
+      "G4",
+      "c984882ad45fa3d9",
+      "RJ2.7",
+      "$1N26"
+    ],
+    [
+      "GBL",
+      "fb32fe65bb63a4fa",
+      "b8216b4f59c8460b",
+      "GND"
+    ],
+    [
+      "GBL",
+      "e1f39061a9e4b419",
+      "95b832d333d782c8",
+      "$1N61"
+    ],
+    [
+      "GBL",
+      "3aa0041f804de0ce",
+      "3f40ae045f962bf3",
+      "P2_CN"
+    ],
+    [
+      "GBL",
+      "e43a3ae421afacd0",
+      "8861484a89d29c6f",
+      "M2A"
+    ]
+  ],
+  "method": "Merged six-layer CAM polygons, drilled all holes, joined per PTH across six layers, labelled groups by project terminal nets only. Hole contact search tolerance 1 um; circles 320 edges. Cross-layer distances are XY projection only, not safety clearance, withstand, test or factory approval."
+}

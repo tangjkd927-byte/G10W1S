@@ -1,0 +1,211 @@
+{
+  "size_mm": [
+    73.92751,
+    72.026899
+  ],
+  "product_mm": [
+    49.92751,
+    40.026899
+  ],
+  "board_origin_mm": [
+    12.0,
+    16.0
+  ],
+  "cam_shift_mm": [
+    11.6494,
+    15.71453
+  ],
+  "marks_each_face_mm": [
+    [
+      11.0,
+      7.0
+    ],
+    [
+      63.92751,
+      65.026899
+    ],
+    [
+      16.0,
+      65.026899
+    ]
+  ],
+  "npth_tools_mm": [
+    [
+      5.0,
+      7.0
+    ],
+    [
+      68.92751,
+      7.0
+    ],
+    [
+      68.92751,
+      65.026899
+    ],
+    [
+      5.0,
+      60.026899
+    ]
+  ],
+  "optical_edge_mm": [
+    5.5,
+    5.5,
+    5.5
+  ],
+  "optical_npth_x_gap_mm": 1.65804,
+  "frame_cu_to_slot_window_tool_mm": [
+    1.0,
+    1.0,
+    2.0
+  ],
+  "contour_count": 5,
+  "slot_width_mm": 2,
+  "retained_neck_mm": 4,
+  "tab_centers_mm": [
+    [
+      20.0,
+      16.0
+    ],
+    [
+      61.927501,
+      20.2
+    ],
+    [
+      49.0,
+      56.026899
+    ],
+    [
+      26.9,
+      56.026899
+    ]
+  ],
+  "tab_gap_cu_window_drill_mm": [
+    [
+      3.43057,
+      3.43057,
+      3.68055
+    ],
+    [
+      0.5175,
+      1.1067,
+      1.06322
+    ],
+    [
+      0.5769,
+      1.07026,
+      1.32025
+    ],
+    [
+      2.37066,
+      2.31986,
+      2.37066
+    ]
+  ],
+  "edge_mm": {
+    "Cu": [
+      0.41269
+    ],
+    "MaskPaste": [
+      0.48171
+    ],
+    "Hole": [
+      0.57751
+    ]
+  },
+  "layer_counts_product_extra": {
+    "GTL": [
+      1177,
+      9
+    ],
+    "G1": [
+      314,
+      0
+    ],
+    "G2": [
+      362,
+      0
+    ],
+    "G3": [
+      391,
+      0
+    ],
+    "G4": [
+      319,
+      0
+    ],
+    "GBL": [
+      1106,
+      9
+    ],
+    "GTS": [
+      292,
+      3
+    ],
+    "GBS": [
+      283,
+      3
+    ],
+    "GTO": [
+      202,
+      0
+    ],
+    "GBO": [
+      549,
+      0
+    ],
+    "GTP": [
+      256,
+      0
+    ],
+    "GBP": [
+      247,
+      0
+    ]
+  },
+  "pth": 296,
+  "npth": 7,
+  "product_graphics_and_drills_translation_verified": true,
+  "input_name": "G10W1S_PCB_V3.7_Gerber.zip",
+  "input_sha256": "b6eb8fee3cb3ef032b45cf3d4df38cbc3313062f1079c24b59e95dd7285c0c85",
+  "panel_sha256": "9ecf6f95366a61a4b3a026c5c64d87a186a167cb8401ef25ff9e7681bda8110a",
+  "source_outline_mm": [
+    49.92751,
+    40.0269
+  ],
+  "source_note": "Gerber positions promoted losslessly to 4.6 mm; nominal V3.5 outline retained to 10 nm export rounding.",
+  "assembly": {
+    "verified_against_V35": true,
+    "stencil_top": 256,
+    "stencil_bottom": 245,
+    "excluded_bottom_paste": 2,
+    "DNP_panel_centre_mm": [
+      40.900001,
+      17.2
+    ],
+    "SMT_top": 32,
+    "SMT_bottom": 98,
+    "THT": 7,
+    "assembly_data_sha256": {
+      "_装配明细.csv": "6b12b3e257facedb91e650e63a4d94db464b88cf94814857361eeceaf1ab55e1",
+      "_Panel_SMT.csv": "20c9883cc1f77de50e8ecd3324d7799512243a9ca14ee3089410c2f751243e82",
+      "_Panel_Stencil_R99DNP.zip": "12a0effdb3c43a05c06a4355dbd641c57b8cc27d071e72b73ec4c145bf123dde"
+    }
+  },
+  "single_board_drc": {
+    "sha256": "61bd93d349f15e5c8218f3b73d07a1dd93953473b976d8454de04764fc570e96",
+    "passed": true,
+    "export_hash_matched": true,
+    "gerber_hash_matched": true
+  },
+  "single_board_process_flags": [
+    "T via_drill_at_mask",
+    "T via_drill_at_paste",
+    "B via_drill_at_mask",
+    "B via_drill_at_paste"
+  ],
+  "via_diameter_mm": [
+    0.3,
+    0.45
+  ],
+  "via_count": 263
+}

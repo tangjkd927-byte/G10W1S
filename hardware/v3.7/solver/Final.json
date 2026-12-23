@@ -1,0 +1,399 @@
+{
+  "project": "G10W1S_PCB_V3.7.epro2",
+  "gerbers": "G10W1S_PCB_V3.7_Gerber.zip",
+  "sha256_project": "c4dd273943c208183c23ca1b43748aa4a3a1f76bd7f7d67332d4f5129e92e07d",
+  "sha256_gerbers": "b6eb8fee3cb3ef032b45cf3d4df38cbc3313062f1079c24b59e95dd7285c0c85",
+  "dielectric_mm": [
+    0.0994,
+    0.55,
+    0.1088,
+    0.55,
+    0.0994
+  ],
+  "copper_mm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "dk": [
+    4.1,
+    4.6,
+    4.16,
+    4.6,
+    4.1
+  ],
+  "step_mm": 0.75,
+  "min_mesh_mm": 0.003,
+  "attempted": 320,
+  "solved": 302,
+  "pairs_present": 24,
+  "missing": [],
+  "summaries": {
+    "P2_A": {
+      "n": 25,
+      "layers": [
+        3,
+        4,
+        6
+      ],
+      "nominal_min": 93.39,
+      "nominal_max": 104.069,
+      "narrowed_min": 96.732,
+      "narrowed_max": 106.717,
+      "grid_delta_max": 0.638,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P2_B": {
+      "n": 13,
+      "layers": [
+        4
+      ],
+      "nominal_min": 83.583,
+      "nominal_max": 103.911,
+      "narrowed_min": 86.345,
+      "narrowed_max": 106.92,
+      "grid_delta_max": 0.696,
+      "outside": 2,
+      "outside_uniform": 0,
+      "nonuniform": 2,
+      "low_margin": 0
+    },
+    "P2_C": {
+      "n": 5,
+      "layers": [
+        1
+      ],
+      "nominal_min": 96.735,
+      "nominal_max": 96.775,
+      "narrowed_min": 99.878,
+      "narrowed_max": 99.934,
+      "grid_delta_max": 0.371,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P2_D": {
+      "n": 7,
+      "layers": [
+        1
+      ],
+      "nominal_min": 97.146,
+      "nominal_max": 98.349,
+      "narrowed_min": 100.353,
+      "narrowed_max": 101.481,
+      "grid_delta_max": 0.384,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P3_A": {
+      "n": 3,
+      "layers": [
+        1
+      ],
+      "nominal_min": 93.123,
+      "nominal_max": 94.258,
+      "narrowed_min": 96.335,
+      "narrowed_max": 97.5,
+      "grid_delta_max": 0.477,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P3_B": {
+      "n": 10,
+      "layers": [
+        1
+      ],
+      "nominal_min": 93.3,
+      "nominal_max": 95.771,
+      "narrowed_min": 96.543,
+      "narrowed_max": 98.959,
+      "grid_delta_max": 0.456,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P3_C": {
+      "n": 14,
+      "layers": [
+        1
+      ],
+      "nominal_min": 92.439,
+      "nominal_max": 95.062,
+      "narrowed_min": 95.749,
+      "narrowed_max": 98.279,
+      "grid_delta_max": 0.426,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P3_D": {
+      "n": 16,
+      "layers": [
+        1,
+        4
+      ],
+      "nominal_min": 93.857,
+      "nominal_max": 100.374,
+      "narrowed_min": 97.155,
+      "narrowed_max": 103.847,
+      "grid_delta_max": 0.546,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 1,
+      "low_margin": 0
+    },
+    "P4_A": {
+      "n": 14,
+      "layers": [
+        1
+      ],
+      "nominal_min": 94.634,
+      "nominal_max": 97.149,
+      "narrowed_min": 97.863,
+      "narrowed_max": 100.356,
+      "grid_delta_max": 0.432,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P4_B": {
+      "n": 12,
+      "layers": [
+        1
+      ],
+      "nominal_min": 94.234,
+      "nominal_max": 98.225,
+      "narrowed_min": 97.282,
+      "narrowed_max": 101.372,
+      "grid_delta_max": 0.42,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P4_C": {
+      "n": 11,
+      "layers": [
+        1
+      ],
+      "nominal_min": 96.299,
+      "nominal_max": 100.131,
+      "narrowed_min": 99.469,
+      "narrowed_max": 103.221,
+      "grid_delta_max": 0.378,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "P4_D": {
+      "n": 7,
+      "layers": [
+        1
+      ],
+      "nominal_min": 92.897,
+      "nominal_max": 97.134,
+      "narrowed_min": 95.753,
+      "narrowed_max": 100.309,
+      "grid_delta_max": 0.38,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ2_A": {
+      "n": 33,
+      "layers": [
+        4
+      ],
+      "nominal_min": 74.464,
+      "nominal_max": 98.83,
+      "narrowed_min": 76.648,
+      "narrowed_max": 101.557,
+      "grid_delta_max": 0.505,
+      "outside": 2,
+      "outside_uniform": 0,
+      "nonuniform": 9,
+      "low_margin": 0
+    },
+    "RJ2_B": {
+      "n": 24,
+      "layers": [
+        3
+      ],
+      "nominal_min": 93.122,
+      "nominal_max": 101.96,
+      "narrowed_min": 95.796,
+      "narrowed_max": 104.749,
+      "grid_delta_max": 0.501,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 4,
+      "low_margin": 0
+    },
+    "RJ2_C": {
+      "n": 21,
+      "layers": [
+        2
+      ],
+      "nominal_min": 99.948,
+      "nominal_max": 103.204,
+      "narrowed_min": 102.675,
+      "narrowed_max": 106.08,
+      "grid_delta_max": 0.551,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 3,
+      "low_margin": 0
+    },
+    "RJ2_D": {
+      "n": 34,
+      "layers": [
+        5
+      ],
+      "nominal_min": 65.677,
+      "nominal_max": 103.891,
+      "narrowed_min": 67.5,
+      "narrowed_max": 106.791,
+      "grid_delta_max": 0.564,
+      "outside": 1,
+      "outside_uniform": 0,
+      "nonuniform": 7,
+      "low_margin": 0
+    },
+    "RJ3_A": {
+      "n": 8,
+      "layers": [
+        1
+      ],
+      "nominal_min": 93.818,
+      "nominal_max": 100.932,
+      "narrowed_min": 96.879,
+      "narrowed_max": 104.17,
+      "grid_delta_max": 0.362,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ3_B": {
+      "n": 11,
+      "layers": [
+        4
+      ],
+      "nominal_min": 96.393,
+      "nominal_max": 98.509,
+      "narrowed_min": 99.089,
+      "narrowed_max": 101.235,
+      "grid_delta_max": 0.492,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ3_C": {
+      "n": 7,
+      "layers": [
+        1
+      ],
+      "nominal_min": 99.471,
+      "nominal_max": 101.135,
+      "narrowed_min": 102.669,
+      "narrowed_max": 104.339,
+      "grid_delta_max": 0.348,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ3_D": {
+      "n": 12,
+      "layers": [
+        1
+      ],
+      "nominal_min": 99.877,
+      "nominal_max": 101.032,
+      "narrowed_min": 103.039,
+      "narrowed_max": 104.23,
+      "grid_delta_max": 0.362,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ7_A": {
+      "n": 4,
+      "layers": [
+        1
+      ],
+      "nominal_min": 100.411,
+      "nominal_max": 101.006,
+      "narrowed_min": 103.627,
+      "narrowed_max": 104.242,
+      "grid_delta_max": 0.345,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ7_B": {
+      "n": 3,
+      "layers": [
+        3
+      ],
+      "nominal_min": 98.343,
+      "nominal_max": 99.078,
+      "narrowed_min": 100.988,
+      "narrowed_max": 101.738,
+      "grid_delta_max": 0.423,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ7_C": {
+      "n": 4,
+      "layers": [
+        1
+      ],
+      "nominal_min": 99.981,
+      "nominal_max": 101.048,
+      "narrowed_min": 103.182,
+      "narrowed_max": 104.291,
+      "grid_delta_max": 0.337,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    },
+    "RJ7_D": {
+      "n": 4,
+      "layers": [
+        1
+      ],
+      "nominal_min": 100.047,
+      "nominal_max": 101.076,
+      "narrowed_min": 103.251,
+      "narrowed_max": 104.318,
+      "grid_delta_max": 0.353,
+      "outside": 0,
+      "outside_uniform": 0,
+      "nonuniform": 0,
+      "low_margin": 0
+    }
+  }
+}
