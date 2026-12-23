@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "details": [],
+  "exportSHA256": "c6376faf77aac8a887a64d0dac08ba473821e80123fa22251c80d555ec16fa9a",
+  "gerberSHA256": "23a2ad3166f5a42fbe49f6a55990d36e481c260d30f4c5e6651168bb5a9009e5",
+  "netlistSHA256": "5b05d3859f7a08e03a4e0b680ba56a782afb4bb764efb8d0530a1e2500100660",
+  "project": "63e98b9cd4c92f3a78f531101191135dc48841dc78af2c19b9aa617882f85423",
+  "pcb": "c0225b075f04c461",
+  "checkedUTC": "2026-12-23T07:10:08.428Z"
+}

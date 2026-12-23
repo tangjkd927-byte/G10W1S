@@ -8,3 +8,5 @@
 *_BOM.csv binary
 # Archive files must remain byte-identical to SHA256.txt, including on Windows.
 hardware/v3.5/** -text whitespace=cr-at-eol
+*.pdf binary
+hardware/v3.6/** -text whitespace=cr-at-eol

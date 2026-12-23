@@ -1,0 +1,1766 @@
+{
+  "passed": false,
+  "details": [
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3284",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R93"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3307",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R94"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3330",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R95"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3353",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R96"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3376",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R97"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3399",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R98"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3422",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R99"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3958",
+          "sheet": "e65adf138d3f02ad",
+          "name": "C149"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1330",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1370",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R81"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1409",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R82"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1448",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R83"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1559",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R4"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1599",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R84"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1638",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R85"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1677",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R86"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1788",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1828",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R87"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1867",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R88"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1906",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R89"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1296",
+          "sheet": "e65adf138d3f02ad",
+          "name": "I758"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1281",
+          "sheet": "e65adf138d3f02ad",
+          "name": "U7"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1525",
+          "sheet": "e65adf138d3f02ad",
+          "name": "I946"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1510",
+          "sheet": "e65adf138d3f02ad",
+          "name": "U9"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1754",
+          "sheet": "e65adf138d3f02ad",
+          "name": "I1134"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1739",
+          "sheet": "e65adf138d3f02ad",
+          "name": "U11"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1465",
+          "sheet": "e65adf138d3f02ad",
+          "name": "C114"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1694",
+          "sheet": "e65adf138d3f02ad",
+          "name": "C119"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1923",
+          "sheet": "e65adf138d3f02ad",
+          "name": "C115"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3070",
+          "sheet": "e65adf138d3f02ad",
+          "name": "U5"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3097",
+          "sheet": "e65adf138d3f02ad",
+          "name": "U12"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3124",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R90"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3143",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R91"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3516",
+          "sheet": "e65adf138d3f02ad",
+          "name": "C131"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3499",
+          "sheet": "e65adf138d3f02ad",
+          "name": "D3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3978",
+          "sheet": "e65adf138d3f02ad",
+          "name": "R101"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3766",
+          "sheet": "e65adf138d3f02ad",
+          "name": "PC19"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3722",
+          "sheet": "e65adf138d3f02ad",
+          "name": "PU2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3747",
+          "sheet": "e65adf138d3f02ad",
+          "name": "PL1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1297",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P3_CP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1299",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P3_CN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1301",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P3_DP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1303",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P3_DN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1305",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1326",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1328",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1345",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1347",
+          "sheet": "e65adf138d3f02ad",
+          "name": "$1N98"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1366",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1368",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1385",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1405",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1407",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1424",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1444",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1446",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1463",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M3D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1480",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1526",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P4_CP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1528",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P4_CN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1530",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P4_DP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1532",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P4_DN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1534",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1555",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1557",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1574",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1576",
+          "sheet": "e65adf138d3f02ad",
+          "name": "$1N126"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1595",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1597",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1614",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1634",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1636",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1653",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1673",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1675",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1692",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M4D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1709",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1755",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P2_CP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1757",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P2_CN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1759",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P2_DP"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1761",
+          "sheet": "e65adf138d3f02ad",
+          "name": "P2_DN"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1763",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1784",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1786",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1803",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2D"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1805",
+          "sheet": "e65adf138d3f02ad",
+          "name": "$1N154"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1824",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1826",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1843",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2C"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1863",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1865",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1882",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2B"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1902",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1904",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1921",
+          "sheet": "e65adf138d3f02ad",
+          "name": "M2A"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie1938",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3085",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3087",
+          "sheet": "e65adf138d3f02ad",
+          "name": "MR_OK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3089",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3091",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3093",
+          "sheet": "e65adf138d3f02ad",
+          "name": "CT_3V3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3095",
+          "sheet": "e65adf138d3f02ad",
+          "name": "POR_N"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3112",
+          "sheet": "e65adf138d3f02ad",
+          "name": "VCORE_1V1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3114",
+          "sheet": "e65adf138d3f02ad",
+          "name": "MR_OK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3116",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3118",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3120",
+          "sheet": "e65adf138d3f02ad",
+          "name": "CT_1V1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3122",
+          "sheet": "e65adf138d3f02ad",
+          "name": "POR_N"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3139",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3141",
+          "sheet": "e65adf138d3f02ad",
+          "name": "CT_3V3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3158",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3160",
+          "sheet": "e65adf138d3f02ad",
+          "name": "CT_1V1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3177",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3179",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3196",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3198",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3215",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3217",
+          "sheet": "e65adf138d3f02ad",
+          "name": "POR_N"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3234",
+          "sheet": "e65adf138d3f02ad",
+          "name": "POR_N"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3236",
+          "sheet": "e65adf138d3f02ad",
+          "name": "SW_RST_N"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3301",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_RXC"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3303",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3324",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_CTL"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3326",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3347",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_D0"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3349",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3370",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_D1"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3372",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3393",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_D2"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3395",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3416",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_D3"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3418",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3439",
+          "sheet": "e65adf138d3f02ad",
+          "name": "G2_TXC"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3441",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3461",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3497",
+          "sheet": "e65adf138d3f02ad",
+          "name": "V5_F"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3514",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3531",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3533",
+          "sheet": "e65adf138d3f02ad",
+          "name": "UV_5V"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3535",
+          "sheet": "e65adf138d3f02ad",
+          "name": "OV_5V"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3537",
+          "sheet": "e65adf138d3f02ad",
+          "name": "EN_BUCK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3737",
+          "sheet": "e65adf138d3f02ad",
+          "name": "EN_BUCK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3739",
+          "sheet": "e65adf138d3f02ad",
+          "name": "PG_RAW"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3741",
+          "sheet": "e65adf138d3f02ad",
+          "name": "BUCK_FB"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3743",
+          "sheet": "e65adf138d3f02ad",
+          "name": "V5_SAFE"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3745",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3762",
+          "sheet": "e65adf138d3f02ad",
+          "name": "SW"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3764",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3781",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3798",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3950",
+          "sheet": "e65adf138d3f02ad",
+          "name": "PG_RAW"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3952",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3954",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3956",
+          "sheet": "e65adf138d3f02ad",
+          "name": "MR_OK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3973",
+          "sheet": "e65adf138d3f02ad",
+          "name": "AVDDH"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3975",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3993",
+          "sheet": "e65adf138d3f02ad",
+          "name": "EN_BUCK"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "NETOBJECTONGRID",
+      "primitives": [
+        {
+          "primitiveId": "ie3995",
+          "sheet": "e65adf138d3f02ad",
+          "name": "GND"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "ie121",
+          "sheet": "e65adf138d3f02ad",
+          "name": "DXFRM2($1I13)"
+        },
+        {
+          "primitiveId": "ie130",
+          "sheet": "e65adf138d3f02ad",
+          "name": "DXFRM3($1I14)"
+        },
+        {
+          "primitiveId": "ie283",
+          "sheet": "e65adf138d3f02ad",
+          "name": "DXFRM1($1I16)"
+        }
+      ]
+    }
+  ],
+  "project": "63e98b9cd4c92f3a78f531101191135dc48841dc78af2c19b9aa617882f85423",
+  "sch": "e65adf138d3f02ad"
+}

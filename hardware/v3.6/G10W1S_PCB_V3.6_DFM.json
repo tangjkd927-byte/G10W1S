@@ -1,0 +1,1390 @@
+{
+  "unit": "mm",
+  "source_sha256": "c6376faf77aac8a887a64d0dac08ba473821e80123fa22251c80d555ec16fa9a",
+  "cam_sha256": "23a2ad3166f5a42fbe49f6a55990d36e481c260d30f4c5e6651168bb5a9009e5",
+  "outline": {
+    "edges": 4,
+    "max_delta": 6e-06,
+    "bb": [
+      0.35059999999999997,
+      0.28547,
+      50.27811,
+      40.31237
+    ],
+    "mm": [
+      49.92751,
+      40.0269
+    ]
+  },
+  "drill": {
+    "total": 339,
+    "pth": 336,
+    "npth": 3,
+    "via_subset": 303,
+    "max_delta": 3.15e-05,
+    "diameters": {
+      "0.2032": 303,
+      "0.90002": 26,
+      "1.10002": 6,
+      "2.7432": 1,
+      "3.048": 3
+    },
+    "closest_hole_walls": [
+      0.311463,
+      "84e84165ba9b6744",
+      "af336beb9a147491"
+    ],
+    "via_drill_at_mask_unique": 47,
+    "via_drill_at_mask_centres": 45,
+    "via_drill_at_paste_unique": 45,
+    "via_drill_at_paste_centres": 42
+  },
+  "probe": {
+    "components": 138,
+    "unique_pins": 535,
+    "missing": []
+  },
+  "copper": {
+    "GTL": {
+      "Track": 589,
+      "Track_deviation": 7e-06,
+      "Pad": 292,
+      "Pad_deviation": 0.0001543,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.367483,
+        "NPTH.ie7",
+        "Via",
+        "b3356193de9b3c07",
+        "VCORE_1V1"
+      ],
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1016
+    },
+    "G1": {
+      "Track": 14,
+      "Track_deviation": 6.9e-06,
+      "Pad": 36,
+      "Pad_deviation": 3.15e-05,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.367483,
+        "NPTH.ie7",
+        "Via",
+        "b3356193de9b3c07",
+        "VCORE_1V1"
+      ],
+      "fill": {
+        "source_mm2": 840.89377,
+        "cam_mm2": 841.83957,
+        "xor_mm2": 0.94629
+      },
+      "plane_to_unrelated_drill": [
+        0.204785,
+        "b57d5b5c03da4dbd",
+        "OV_5V",
+        [
+          45.8206,
+          31.03546
+        ]
+      ],
+      "plane_to_unrelated_plated_drill": [
+        0.204785,
+        "b57d5b5c03da4dbd",
+        "OV_5V",
+        [
+          45.8206,
+          31.03546
+        ]
+      ],
+      "plane_to_npth": {
+        "NPTH.ie7": 0.3206,
+        "NPTH.ie8": 0.320593,
+        "NPTH.ie9": 11.71865
+      },
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1778
+    },
+    "G2": {
+      "Track": 64,
+      "Track_deviation": 6.9e-06,
+      "Pad": 36,
+      "Pad_deviation": 3.15e-05,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.367483,
+        "NPTH.ie7",
+        "Via",
+        "b3356193de9b3c07",
+        "VCORE_1V1"
+      ],
+      "fill": {
+        "source_mm2": 692.25439,
+        "cam_mm2": 693.46077,
+        "xor_mm2": 1.207
+      },
+      "plane_to_unrelated_drill": [
+        0.204725,
+        "0ce5daaab14058ce",
+        "CT_3V3",
+        [
+          42.54107,
+          2.80928
+        ]
+      ],
+      "plane_to_unrelated_plated_drill": [
+        0.204725,
+        "0ce5daaab14058ce",
+        "CT_3V3",
+        [
+          42.54107,
+          2.80928
+        ]
+      ],
+      "plane_to_npth": {
+        "NPTH.ie7": 0.3206,
+        "NPTH.ie8": 11.72886,
+        "NPTH.ie9": 11.71865
+      },
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1016
+    },
+    "G3": {
+      "Track": 96,
+      "Track_deviation": 6.9e-06,
+      "Pad": 36,
+      "Pad_deviation": 3.15e-05,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.260225,
+        "NPTH.ie9",
+        "Track",
+        "f5f82f33ebcddf49",
+        "$1N32"
+      ],
+      "fill": {
+        "source_mm2": 500.14802,
+        "cam_mm2": 501.06092,
+        "xor_mm2": 0.91342
+      },
+      "plane_to_unrelated_drill": [
+        0.204747,
+        "f4ea374835836b34",
+        "GND",
+        [
+          22.3106,
+          19.91546
+        ]
+      ],
+      "plane_to_unrelated_plated_drill": [
+        0.204747,
+        "f4ea374835836b34",
+        "GND",
+        [
+          22.3106,
+          19.91546
+        ]
+      ],
+      "plane_to_npth": {
+        "NPTH.ie7": 5.10147,
+        "NPTH.ie8": 13.292719,
+        "NPTH.ie9": 11.71865
+      },
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1016
+    },
+    "G4": {
+      "Track": 19,
+      "Track_deviation": 6.7e-06,
+      "Pad": 36,
+      "Pad_deviation": 3.15e-05,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.320554,
+        "NPTH.ie9",
+        "Track",
+        "bc4505dfb45ec2d7",
+        "$1N26"
+      ],
+      "fill": {
+        "source_mm2": 840.89377,
+        "cam_mm2": 841.83957,
+        "xor_mm2": 0.94629
+      },
+      "plane_to_unrelated_drill": [
+        0.204785,
+        "b57d5b5c03da4dbd",
+        "OV_5V",
+        [
+          45.8206,
+          31.03546
+        ]
+      ],
+      "plane_to_unrelated_plated_drill": [
+        0.204785,
+        "b57d5b5c03da4dbd",
+        "OV_5V",
+        [
+          45.8206,
+          31.03546
+        ]
+      ],
+      "plane_to_npth": {
+        "NPTH.ie7": 0.3206,
+        "NPTH.ie8": 0.320593,
+        "NPTH.ie9": 11.71865
+      },
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1778
+    },
+    "GBL": {
+      "Track": 515,
+      "Track_deviation": 7e-06,
+      "Pad": 283,
+      "Pad_deviation": 0.0001538,
+      "Via": 303,
+      "Via_deviation": 5e-06,
+      "npth_to_pads_vias_tracks": [
+        0.315318,
+        "NPTH.ie7",
+        "Track",
+        "0f16ac7244268ba1",
+        "VCORE_1V1"
+      ],
+      "keepout_count": 3,
+      "keepout_touch": [],
+      "min_nominal_annulus": 0.1016,
+      "min_track_width": 0.1016
+    }
+  },
+  "surface": {
+    "T": {
+      "openings": 292,
+      "paste": 256,
+      "silk_marks": 202,
+      "least_web": [
+        [
+          0.19837,
+          "R13.1",
+          "R13.2"
+        ],
+        [
+          0.19837,
+          "R15.1",
+          "R15.2"
+        ],
+        [
+          0.19837,
+          "R19.1",
+          "R19.2"
+        ]
+      ],
+      "web_under_100um": 0,
+      "web_touching": 0,
+      "u4_web": [
+        0.19979,
+        "U4.113",
+        "U4.112"
+      ],
+      "silk_closest": [
+        [
+          0.10148,
+          "PR23.1",
+          [
+            46.840595,
+            34.42055
+          ]
+        ],
+        [
+          0.10148,
+          "PR23.2",
+          [
+            46.840595,
+            31.65038
+          ]
+        ],
+        [
+          0.10148,
+          "PR24.1",
+          [
+            48.710595,
+            34.42055
+          ]
+        ],
+        [
+          0.10148,
+          "PR24.2",
+          [
+            48.710595,
+            31.65038
+          ]
+        ],
+        [
+          0.10148,
+          "R78.1",
+          [
+            46.840595,
+            28.40038
+          ]
+        ]
+      ],
+      "silk_touching": [],
+      "silk_under_100um": 0,
+      "via_drill_at_mask": [
+        [
+          "02e81252ea469548",
+          "LED3.2",
+          -0.1016,
+          [
+            44.42752,
+            5.47777
+          ]
+        ],
+        [
+          "12a5b3ee2abd95c7",
+          "R72.1",
+          -0.1524,
+          [
+            46.08137,
+            10.47777
+          ]
+        ],
+        [
+          "146c76430bcb2ecf",
+          "C130.2",
+          -0.1524,
+          [
+            43.20774,
+            11.80928
+          ]
+        ],
+        [
+          "1e537588fdafdfb3",
+          "R15.2",
+          -0.1524,
+          [
+            46.3506,
+            7.51624
+          ]
+        ],
+        [
+          "2420b1661807cb2e",
+          "R38.1",
+          -0.1524,
+          [
+            47.96964,
+            8.95213
+          ]
+        ],
+        [
+          "548cdba0ad29e4d4",
+          "C99.1",
+          -0.1524,
+          [
+            48.96964,
+            15.95213
+          ]
+        ],
+        [
+          "60d0c1c712758c24",
+          "C95.1",
+          -0.1524,
+          [
+            44.25536,
+            1.33308
+          ]
+        ],
+        [
+          "69e2d7b0097a1801",
+          "PR24.2",
+          -0.1524,
+          [
+            48.82679,
+            32.19023
+          ]
+        ],
+        [
+          "7694b94d6d34173a",
+          "R38.2",
+          -0.1524,
+          [
+            47.96598,
+            9.82393
+          ]
+        ],
+        [
+          "8ea131a4d314395b",
+          "C113.2",
+          -0.1524,
+          [
+            41.87441,
+            9.33309
+          ]
+        ],
+        [
+          "9894eb82d6150fd2",
+          "C130.1",
+          -0.1524,
+          [
+            43.96964,
+            11.71404
+          ]
+        ],
+        [
+          "acaa2de8bfa20c3d",
+          "R90.1",
+          -0.1524,
+          [
+            42.49345,
+            6.47594
+          ]
+        ],
+        [
+          "b28c3b925c0e6be2",
+          "R90.2",
+          -0.14751,
+          [
+            42.25536,
+            7.3807
+          ]
+        ],
+        [
+          "d4df2a73bdcd726f",
+          "DXFRM1.10",
+          -0.1016,
+          [
+            20.73155,
+            23.19023
+          ]
+        ],
+        [
+          "d91cdea00cb0a9f0",
+          "DXFRM2.4",
+          -0.06922,
+          [
+            32.30298,
+            23.04737
+          ]
+        ],
+        [
+          "e585983384424a28",
+          "C127.2",
+          -0.1524,
+          [
+            41.87441,
+            12.80928
+          ]
+        ],
+        [
+          "f00202057eb28589",
+          "R80.2",
+          -0.1524,
+          [
+            48.73155,
+            25.80928
+          ]
+        ],
+        [
+          "fad94e6c926acba2",
+          "DXFRM1.7",
+          -0.06207,
+          [
+            18.16012,
+            23.28547
+          ]
+        ],
+        [
+          "fe5d86910b0a84fd",
+          "PR23.1",
+          -0.1524,
+          [
+            46.92202,
+            33.90451
+          ]
+        ]
+      ],
+      "via_drill_at_paste": [
+        [
+          "02e81252ea469548",
+          "LED3.2",
+          -0.1016,
+          [
+            44.42752,
+            5.47777
+          ]
+        ],
+        [
+          "12a5b3ee2abd95c7",
+          "R72.1",
+          -0.1016,
+          [
+            46.08137,
+            10.47777
+          ]
+        ],
+        [
+          "146c76430bcb2ecf",
+          "C130.2",
+          -0.1016,
+          [
+            43.20774,
+            11.80928
+          ]
+        ],
+        [
+          "1e537588fdafdfb3",
+          "R15.2",
+          -0.1016,
+          [
+            46.3506,
+            7.51624
+          ]
+        ],
+        [
+          "2420b1661807cb2e",
+          "R38.1",
+          -0.1016,
+          [
+            47.96964,
+            8.95213
+          ]
+        ],
+        [
+          "548cdba0ad29e4d4",
+          "C99.1",
+          -0.1016,
+          [
+            48.96964,
+            15.95213
+          ]
+        ],
+        [
+          "60d0c1c712758c24",
+          "C95.1",
+          -0.1016,
+          [
+            44.25536,
+            1.33308
+          ]
+        ],
+        [
+          "69e2d7b0097a1801",
+          "PR24.2",
+          -0.1016,
+          [
+            48.82679,
+            32.19023
+          ]
+        ],
+        [
+          "7694b94d6d34173a",
+          "R38.2",
+          -0.1016,
+          [
+            47.96598,
+            9.82393
+          ]
+        ],
+        [
+          "8ea131a4d314395b",
+          "C113.2",
+          -0.1016,
+          [
+            41.87441,
+            9.33309
+          ]
+        ],
+        [
+          "9894eb82d6150fd2",
+          "C130.1",
+          -0.1016,
+          [
+            43.96964,
+            11.71404
+          ]
+        ],
+        [
+          "acaa2de8bfa20c3d",
+          "R90.1",
+          -0.1016,
+          [
+            42.49345,
+            6.47594
+          ]
+        ],
+        [
+          "d4df2a73bdcd726f",
+          "DXFRM1.10",
+          -0.1016,
+          [
+            20.73155,
+            23.19023
+          ]
+        ],
+        [
+          "d91cdea00cb0a9f0",
+          "DXFRM2.4",
+          -0.06922,
+          [
+            32.30298,
+            23.04737
+          ]
+        ],
+        [
+          "e585983384424a28",
+          "C127.2",
+          -0.1016,
+          [
+            41.87441,
+            12.80928
+          ]
+        ],
+        [
+          "f00202057eb28589",
+          "R80.2",
+          -0.1016,
+          [
+            48.73155,
+            25.80928
+          ]
+        ],
+        [
+          "fad94e6c926acba2",
+          "DXFRM1.7",
+          -0.06207,
+          [
+            18.16012,
+            23.28547
+          ]
+        ],
+        [
+          "fe5d86910b0a84fd",
+          "PR23.1",
+          -0.1016,
+          [
+            46.92202,
+            33.90451
+          ]
+        ]
+      ],
+      "via_ring_at_mask": 19,
+      "smallest_opening_dims_mm": [
+        0.2,
+        0.6016,
+        0.64,
+        0.6416
+      ],
+      "mask_bb_error": 0.0001543,
+      "max_paste_vs_pad_box_center_mm": [
+        0.041769,
+        "R80.2"
+      ]
+    },
+    "B": {
+      "openings": 283,
+      "paste": 247,
+      "silk_marks": 549,
+      "least_web": [
+        [
+          0.19008,
+          "PU3.8",
+          "PU3.6"
+        ],
+        [
+          0.19008,
+          "PU3.9",
+          "PU3.6"
+        ],
+        [
+          0.19837,
+          "R1.1",
+          "R1.2"
+        ]
+      ],
+      "web_under_100um": 0,
+      "web_touching": 0,
+      "u4_web": null,
+      "silk_closest": [
+        [
+          0.10148,
+          "PR25.1",
+          [
+            42.620595,
+            17.13055
+          ]
+        ],
+        [
+          0.10148,
+          "PR25.2",
+          [
+            42.620595,
+            14.36038
+          ]
+        ],
+        [
+          0.10148,
+          "PR26.1",
+          [
+            40.51551,
+            13.225465
+          ]
+        ],
+        [
+          0.10148,
+          "PR26.2",
+          [
+            43.28568,
+            13.225465
+          ]
+        ],
+        [
+          0.10148,
+          "PR27.1",
+          [
+            40.690595,
+            9.71055
+          ]
+        ]
+      ],
+      "silk_touching": [],
+      "silk_under_100um": 0,
+      "via_drill_at_mask": [
+        [
+          "0900d1e2483f2388",
+          "C3.2",
+          -0.1524,
+          [
+            31.87441,
+            5.57118
+          ]
+        ],
+        [
+          "0a1151d3e81a024e",
+          "C100.1",
+          -0.1524,
+          [
+            40.06488,
+            1.71404
+          ]
+        ],
+        [
+          "14d63df0e1ca1938",
+          "C63.2",
+          -0.1524,
+          [
+            26.06488,
+            7.14261
+          ]
+        ],
+        [
+          "19887d545eeaa818",
+          "C63.1",
+          -0.1524,
+          [
+            26.49345,
+            4.71404
+          ]
+        ],
+        [
+          "20f9fd4cacaaa3c9",
+          "R91.1",
+          -0.1524,
+          [
+            30.96964,
+            7.6188
+          ]
+        ],
+        [
+          "27f3031c04a0f2bd",
+          "R91.2",
+          -0.1524,
+          [
+            32.30298,
+            7.6188
+          ]
+        ],
+        [
+          "3c2eb3df9d60490f",
+          "C104.2",
+          -0.1524,
+          [
+            25.96964,
+            21.47594
+          ]
+        ],
+        [
+          "4072d68b4cd7de03",
+          "R77.1",
+          -0.1524,
+          [
+            44.49345,
+            13.09499
+          ]
+        ],
+        [
+          "45541f544529fe7d",
+          "LED6.2",
+          -0.1016,
+          [
+            34.54107,
+            10.09499
+          ]
+        ],
+        [
+          "537572f7469e6c62",
+          "PC3.2",
+          -0.1016,
+          [
+            28.01726,
+            6.99975
+          ]
+        ],
+        [
+          "5b2e6ebcdf5c1594",
+          "C3.1",
+          -0.1524,
+          [
+            31.77917,
+            3.47594
+          ]
+        ],
+        [
+          "6e748c47798d2994",
+          "Y1.4",
+          -0.1016,
+          [
+            45.30298,
+            8.19023
+          ]
+        ],
+        [
+          "87f06994c5a126ad",
+          "LED8.2",
+          -0.1016,
+          [
+            33.63631,
+            14.66642
+          ]
+        ],
+        [
+          "88e71563a36aedfa",
+          "C145.2",
+          -0.1524,
+          [
+            44.92203,
+            3.95213
+          ]
+        ],
+        [
+          "8c5de6ce9821d25f",
+          "C149.1",
+          -0.1524,
+          [
+            36.44584,
+            10.42832
+          ]
+        ],
+        [
+          "8fd17188229d1ede",
+          "Y1.2",
+          -0.1016,
+          [
+            43.16012,
+            10.3807
+          ]
+        ],
+        [
+          "a0478b308281058d",
+          "C104.1",
+          -0.1524,
+          [
+            25.96964,
+            20.6188
+          ]
+        ],
+        [
+          "a4784046be53e9b7",
+          "R93.2",
+          -0.1524,
+          [
+            26.16012,
+            3.23785
+          ]
+        ],
+        [
+          "a924e2eea5a482c5",
+          "C145.1",
+          -0.1524,
+          [
+            44.73155,
+            4.52356
+          ]
+        ],
+        [
+          "abe2504f28683307",
+          "C149.2",
+          -0.1524,
+          [
+            37.30298,
+            10.42832
+          ]
+        ],
+        [
+          "b9d767a993dd6ed8",
+          "C100.2",
+          -0.1524,
+          [
+            40.16012,
+            2.57118
+          ]
+        ],
+        [
+          "ba9958f5246c7e55",
+          "Y1.3",
+          -0.1016,
+          [
+            44.87441,
+            10.90451
+          ]
+        ],
+        [
+          "bc91ed065aa9f640",
+          "C100.1",
+          -0.071836,
+          [
+            40.49345,
+            1.99975
+          ]
+        ],
+        [
+          "bf8a8fceb7df5609",
+          "C111.2",
+          -0.1524,
+          [
+            44.87441,
+            6.19023
+          ]
+        ],
+        [
+          "c341e6898b5b49fc",
+          "L1.1",
+          -0.1016,
+          [
+            38.44583,
+            4.19023
+          ]
+        ],
+        [
+          "c62fe5ea1f4841dc",
+          "R92.2",
+          -0.1524,
+          [
+            30.1125,
+            5.90451
+          ]
+        ],
+        [
+          "d4df2a73bdcd726f",
+          "C36.1",
+          -0.1524,
+          [
+            20.73155,
+            23.19023
+          ]
+        ],
+        [
+          "d87ed65876f8eca4",
+          "L1.2",
+          -0.1016,
+          [
+            33.96965,
+            4.19023
+          ]
+        ],
+        [
+          "e712418787ee8fb7",
+          "R76.1",
+          -0.1524,
+          [
+            28.25536,
+            2.99975
+          ]
+        ],
+        [
+          "fad94e6c926acba2",
+          "C135.1",
+          -0.1524,
+          [
+            18.16012,
+            23.28547
+          ]
+        ],
+        [
+          "fe5d86910b0a84fd",
+          "C131.2",
+          -0.07883,
+          [
+            46.92202,
+            33.90451
+          ]
+        ]
+      ],
+      "via_drill_at_paste": [
+        [
+          "0900d1e2483f2388",
+          "C3.2",
+          -0.1016,
+          [
+            31.87441,
+            5.57118
+          ]
+        ],
+        [
+          "0a1151d3e81a024e",
+          "C100.1",
+          -0.1016,
+          [
+            40.06488,
+            1.71404
+          ]
+        ],
+        [
+          "14d63df0e1ca1938",
+          "C63.2",
+          -0.0588,
+          [
+            26.06488,
+            7.14261
+          ]
+        ],
+        [
+          "19887d545eeaa818",
+          "C63.1",
+          -0.1016,
+          [
+            26.49345,
+            4.71404
+          ]
+        ],
+        [
+          "20f9fd4cacaaa3c9",
+          "R91.1",
+          -0.1016,
+          [
+            30.96964,
+            7.6188
+          ]
+        ],
+        [
+          "3c2eb3df9d60490f",
+          "C104.2",
+          -0.1016,
+          [
+            25.96964,
+            21.47594
+          ]
+        ],
+        [
+          "4072d68b4cd7de03",
+          "R77.1",
+          -0.1016,
+          [
+            44.49345,
+            13.09499
+          ]
+        ],
+        [
+          "45541f544529fe7d",
+          "LED6.2",
+          -0.1016,
+          [
+            34.54107,
+            10.09499
+          ]
+        ],
+        [
+          "537572f7469e6c62",
+          "PC3.2",
+          -0.1016,
+          [
+            28.01726,
+            6.99975
+          ]
+        ],
+        [
+          "5b2e6ebcdf5c1594",
+          "C3.1",
+          -0.1016,
+          [
+            31.77917,
+            3.47594
+          ]
+        ],
+        [
+          "6e748c47798d2994",
+          "Y1.4",
+          -0.1016,
+          [
+            45.30298,
+            8.19023
+          ]
+        ],
+        [
+          "87f06994c5a126ad",
+          "LED8.2",
+          -0.1016,
+          [
+            33.63631,
+            14.66642
+          ]
+        ],
+        [
+          "88e71563a36aedfa",
+          "C145.2",
+          -0.1016,
+          [
+            44.92203,
+            3.95213
+          ]
+        ],
+        [
+          "8c5de6ce9821d25f",
+          "C149.1",
+          -0.1016,
+          [
+            36.44584,
+            10.42832
+          ]
+        ],
+        [
+          "8fd17188229d1ede",
+          "Y1.2",
+          -0.1016,
+          [
+            43.16012,
+            10.3807
+          ]
+        ],
+        [
+          "a0478b308281058d",
+          "C104.1",
+          -0.1016,
+          [
+            25.96964,
+            20.6188
+          ]
+        ],
+        [
+          "a4784046be53e9b7",
+          "R93.2",
+          -0.1016,
+          [
+            26.16012,
+            3.23785
+          ]
+        ],
+        [
+          "a924e2eea5a482c5",
+          "C145.1",
+          -0.1016,
+          [
+            44.73155,
+            4.52356
+          ]
+        ],
+        [
+          "abe2504f28683307",
+          "C149.2",
+          -0.1016,
+          [
+            37.30298,
+            10.42832
+          ]
+        ],
+        [
+          "b9d767a993dd6ed8",
+          "C100.2",
+          -0.1016,
+          [
+            40.16012,
+            2.57118
+          ]
+        ],
+        [
+          "ba9958f5246c7e55",
+          "Y1.3",
+          -0.1016,
+          [
+            44.87441,
+            10.90451
+          ]
+        ],
+        [
+          "bc91ed065aa9f640",
+          "C100.1",
+          -0.021036,
+          [
+            40.49345,
+            1.99975
+          ]
+        ],
+        [
+          "bf8a8fceb7df5609",
+          "C111.2",
+          -0.1016,
+          [
+            44.87441,
+            6.19023
+          ]
+        ],
+        [
+          "c341e6898b5b49fc",
+          "L1.1",
+          -0.1016,
+          [
+            38.44583,
+            4.19023
+          ]
+        ],
+        [
+          "c62fe5ea1f4841dc",
+          "R92.2",
+          -0.1016,
+          [
+            30.1125,
+            5.90451
+          ]
+        ],
+        [
+          "d4df2a73bdcd726f",
+          "C36.1",
+          -0.1016,
+          [
+            20.73155,
+            23.19023
+          ]
+        ],
+        [
+          "d87ed65876f8eca4",
+          "L1.2",
+          -0.1016,
+          [
+            33.96965,
+            4.19023
+          ]
+        ],
+        [
+          "e712418787ee8fb7",
+          "R76.1",
+          -0.1016,
+          [
+            28.25536,
+            2.99975
+          ]
+        ],
+        [
+          "fad94e6c926acba2",
+          "C135.1",
+          -0.1016,
+          [
+            18.16012,
+            23.28547
+          ]
+        ]
+      ],
+      "via_ring_at_mask": 33,
+      "smallest_opening_dims_mm": [
+        0.25001,
+        0.28001,
+        0.3,
+        0.35001
+      ],
+      "mask_bb_error": 0.0001538,
+      "max_paste_vs_pad_box_center_mm": [
+        0.077433,
+        "PC5.1"
+      ]
+    }
+  },
+  "fiducials": {
+    "T": {
+      "count": 0,
+      "records": [],
+      "farthest_pair": null,
+      "largest_triangle_mm2": null,
+      "min_center_to_edge": null,
+      "preferred_d3_count": 0,
+      "min_from_opening": {}
+    },
+    "B": {
+      "count": 0,
+      "records": [],
+      "farthest_pair": null,
+      "largest_triangle_mm2": null,
+      "min_center_to_edge": null,
+      "preferred_d3_count": 0,
+      "min_from_opening": {}
+    }
+  },
+  "issues": [
+    "T via_drill_at_mask",
+    "T via_drill_at_paste",
+    "B via_drill_at_mask",
+    "B via_drill_at_paste"
+  ],
+  "limitations": [
+    "Fiducials: all unnetted standalone surface pads; no minimum count or panel-rule assumption.",
+    "Fiducial distances from mask opening to same-side CAM objects, all drill walls and outline centerline.",
+    "Body distances use project layer 48 outlines; no 3D occlusion or machine tolerance.",
+    "Preferred D3 surplus: advisory distance from a 1.5 mm radius to the listed geometry, both bodies,",
+    "keepout and requested GND zone boundary. Edge_minus_5 reserves 5 mm beyond the disk.",
+    "Distances in mm. Cam origin. Nominal geometry only; no drill or layer registration tolerance.",
+    "The PTH drill file already includes the via subset. No duplicate drill count.",
+    "Mask checks compare bounding boxes, not exact shape equality. Paste is associated by location, not area.",
+    "Silk arcs bounded to 0.00005 mm sagitta. Negative contact distance is a flag, not penetration depth.",
+    "Fill area XY comparison by 0.025 mm horizontal scan lines; not copper connectivity or impedance testing.",
+    "Names are inherited from the matched source. This is not a CAM netlist extraction or vendor sign-off."
+  ],
+  "drc_record": {
+    "sha256": "1db24eed097804fdf3f25f4ffa9bc0a725192059692f02401321c65af06ae221",
+    "passed": true,
+    "export_hash_matched": true,
+    "gerber_hash_matched": true
+  },
+  "additional_local_flags": [],
+  "assembly_reuse": {
+    "verified_against_V35": true,
+    "stencil_top": 256,
+    "stencil_bottom": 245,
+    "excluded_bottom_paste": 2,
+    "DNP_panel_centre_mm": [
+      40.900001,
+      17.2
+    ],
+    "SMT_top": 32,
+    "SMT_bottom": 98,
+    "THT": 7,
+    "assembly_data_sha256": {
+      "_装配明细.csv": "6b12b3e257facedb91e650e63a4d94db464b88cf94814857361eeceaf1ab55e1",
+      "_Panel_SMT.csv": "20c9883cc1f77de50e8ecd3324d7799512243a9ca14ee3089410c2f751243e82",
+      "_Panel_Stencil_R99DNP.zip": "936738db9261b15f52e5f39b1854052d96159d63562dfc60b832a58dc099419d"
+    }
+  },
+  "other_flags": [],
+  "status": "local review only; via-in-pad requires verified filled and plated process"
+}

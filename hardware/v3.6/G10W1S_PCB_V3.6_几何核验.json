@@ -1,0 +1,1474 @@
+{
+  "archive": "G10W1S_PCB_V3.6.epro2",
+  "sha256": "c6376faf77aac8a887a64d0dac08ba473821e80123fa22251c80d555ec16fa9a",
+  "geometry": {
+    "pad": 536,
+    "line": 1297,
+    "via": 303
+  },
+  "populated_areas": [
+    "0c4d1ca6b915b70c:GND@L2",
+    "97015b7868b1aacf:GND@L5",
+    "c2aeb7846144aaa7:AVDDH@L3",
+    "ccc83f2d9e7ffdb9:VCORE_1V1@L4"
+  ],
+  "gap_screen_mm": 0.25,
+  "cable_vs_system": {
+    "RJ2": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          8.75743,
+          "50eca79eecba6126:$1N25@L5",
+          "U7.6:@L6"
+        ],
+        "adjacent_plane": [
+          4.13328,
+          "50eca79eecba6126:$1N25@L5",
+          "ccc83f2d9e7ffdb9:VCORE_1V1@L4"
+        ],
+        "far": [
+          6.03539,
+          "50eca79eecba6126:$1N25@L5",
+          "DXFRM1.1:$1N107@L1"
+        ],
+        "far_plane": [
+          4.13328,
+          "50eca79eecba6126:$1N25@L5",
+          "0c4d1ca6b915b70c:GND@L2"
+        ],
+        "same": [
+          5.3061,
+          "50eca79eecba6126:$1N25@L5",
+          "C114.1:GND@TH"
+        ],
+        "same_plane": [
+          4.13328,
+          "50eca79eecba6126:$1N25@L5",
+          "97015b7868b1aacf:GND@L5"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    },
+    "RJ3": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          9.06577,
+          "7029f6bd5c880bc5:$1N43@L4",
+          "a898903b3fd58594:UV_5V@L3"
+        ],
+        "adjacent_plane": [
+          2.00111,
+          "R89.2:$1N154@L6",
+          "97015b7868b1aacf:GND@L5"
+        ],
+        "far": [
+          1.80815,
+          "2b61663403c4e587:$1N41@L1",
+          "D3.1:GND@L6"
+        ],
+        "far_plane": [
+          2.00111,
+          "R89.2:$1N154@L6",
+          "0c4d1ca6b915b70c:GND@L2"
+        ],
+        "same": [
+          2.32355,
+          "R89.2:$1N154@L6",
+          "755429fc2a6f2d5f:GND@L6"
+        ],
+        "same_plane": [
+          2.90566,
+          "8861484a89d29c6f:M2A@TH",
+          "0c4d1ca6b915b70c:GND@L2"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    },
+    "RJ7": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          11.40174,
+          "7e63efdd5e15e14e:$1N14@L3",
+          "c0cb697cf38606ff:P3_DN@L4"
+        ],
+        "adjacent_plane": [
+          3.57984,
+          "50107a7e5e674818:$1N126@L6",
+          "97015b7868b1aacf:GND@L5"
+        ],
+        "far": [
+          5.8161,
+          "50107a7e5e674818:$1N126@L6",
+          "C137.1:$1N107@L1"
+        ],
+        "far_plane": [
+          3.57984,
+          "50107a7e5e674818:$1N126@L6",
+          "0c4d1ca6b915b70c:GND@L2"
+        ],
+        "same": [
+          4.6859,
+          "C119.2:$1N126@TH",
+          "C114.1:GND@TH"
+        ],
+        "same_plane": [
+          2.85603,
+          "C119.2:$1N126@TH",
+          "0c4d1ca6b915b70c:GND@L2"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    }
+  },
+  "port_to_port": {
+    "RJ2/RJ3": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          5.95699,
+          "9355a0f817dfca93:$1N28@L2",
+          "5df0f20795eb4693:$1N48@L1"
+        ],
+        "far": [
+          1.60318,
+          "R3.2:$1N98@L6",
+          "5df0f20795eb4693:$1N48@L1"
+        ],
+        "same": [
+          1.57111,
+          "e23988cc1a5074b9:$1N32@L4",
+          "RJ3.8:$1N48@TH"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    },
+    "RJ2/RJ7": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          6.46617,
+          "74762078afb5753d:$1N25@L5",
+          "50107a7e5e674818:$1N126@L6"
+        ],
+        "far": [
+          4.90955,
+          "74762078afb5753d:$1N25@L5",
+          "abc0a729beee5e23:$1N16@L1"
+        ],
+        "same": [
+          3.64363,
+          "RJ2.8:$1N25@TH",
+          "RJ7.1:$1N16@TH"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    },
+    "RJ3/RJ7": {
+      "minimum_xy_mm": {
+        "adjacent": [
+          32.11213,
+          "19d0c3897a4c3597:$1N44@L4",
+          "7e63efdd5e15e14e:$1N14@L3"
+        ],
+        "far": [
+          24.35276,
+          "5df0f20795eb4693:$1N48@L1",
+          "50107a7e5e674818:$1N126@L6"
+        ],
+        "same": [
+          23.52872,
+          "RJ3.8:$1N48@TH",
+          "C119.2:$1N126@TH"
+        ]
+      },
+      "below_limit_or_overlap": {},
+      "examples": {}
+    }
+  },
+  "barriers": [
+    {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "area_mm2": 126.4692,
+      "six_layers": true,
+      "bounds_mm": [
+        8.36,
+        24.17,
+        25.78,
+        31.43
+      ],
+      "nearest_solid_mm": [
+        0.19,
+        "DXFRM1.10:$1N94@L1"
+      ],
+      "nearest_via_mm": [
+        0.9668,
+        "fad94e6c926acba2:$1N99@TH"
+      ],
+      "nearest_pour_mm": [
+        0.13,
+        "0c4d1ca6b915b70c:GND@L2"
+      ]
+    },
+    {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "area_mm2": 118.0476,
+      "six_layers": true,
+      "bounds_mm": [
+        25.8,
+        24.17,
+        42.06,
+        31.43
+      ],
+      "nearest_solid_mm": [
+        0.19,
+        "DXFRM2.10:$1N163@L1"
+      ],
+      "nearest_via_mm": [
+        0.2468,
+        "fd636040de8f14dd:VCORE_1V1@TH"
+      ],
+      "nearest_pour_mm": [
+        0.13,
+        "0c4d1ca6b915b70c:GND@L2"
+      ]
+    },
+    {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "area_mm2": 119.939,
+      "six_layers": true,
+      "bounds_mm": [
+        8.1,
+        0.85,
+        15.4,
+        17.28
+      ],
+      "nearest_solid_mm": [
+        0.17,
+        "DXFRM3.13:$1N16@L1"
+      ],
+      "nearest_via_mm": [
+        0.8968,
+        "77b54e9ce7530be0:$1N135@TH"
+      ],
+      "nearest_pour_mm": [
+        0.13,
+        "0c4d1ca6b915b70c:GND@L2"
+      ]
+    }
+  ],
+  "magnetic_shells": {
+    "DXFRM1": {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "bounds_mm": [
+        9.4,
+        24.25,
+        24.5,
+        31.35
+      ]
+    },
+    "DXFRM2": {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "bounds_mm": [
+        26.55,
+        24.25,
+        41.65,
+        31.35
+      ]
+    },
+    "DXFRM3": {
+      "objects": {},
+      "planes": [],
+      "nets": [],
+      "parts": [],
+      "supply_hits": [],
+      "bounds_mm": [
+        8.2,
+        1.95,
+        15.3,
+        17.05
+      ]
+    }
+  },
+  "review": [],
+  "identity": {
+    "baseline_sha256": "0d451f20d4577c3c3d699dd15c9e9a236c238ba7ddf0cde63f7b359f19b1ade1",
+    "pcb_id": "c0225b075f04c461",
+    "stack_mm": [
+      0.035,
+      0.0994,
+      0.0152,
+      0.55,
+      0.0152,
+      0.1088,
+      0.0152,
+      0.55,
+      0.0152,
+      0.0994,
+      0.035
+    ],
+    "dielectric_Dk": [
+      4.1,
+      4.6,
+      4.16,
+      4.6,
+      4.1
+    ],
+    "netlist_sha256": "5b05d3859f7a08e03a4e0b680ba56a782afb4bb764efb8d0530a1e2500100660",
+    "pins_unchanged": 535,
+    "nets": 122,
+    "positions_and_footprints_unchanged": 138,
+    "interfaces": [
+      "P1",
+      "RJ2",
+      "RJ3",
+      "RJ7"
+    ],
+    "outline_and_mounting_holes_unchanged": true,
+    "schematic_signature_unchanged": true,
+    "via_delta": 0,
+    "rules_identical": false,
+    "region_changes": [
+      "2add83670ea28945",
+      "76e918bca9718945",
+      "bbfff5819ffb40e3",
+      "bccc5970794dcf43",
+      "f71d53c35f7aa818"
+    ]
+  },
+  "discrete": {
+    "min_excluding_planes_mm": [
+      0.10368707161103291,
+      "ba17a84461f1f63d:VCORE_1V1@TH",
+      "63b98fa92189c7bb:$1N76@L6"
+    ],
+    "possible_split_groups": {},
+    "awaiting_repour": [],
+    "nets_screened": 122,
+    "method": "Discrete pad/via/line contacts; filled islands joined by plated centres. No plant net extraction. Verify plane connections with DRC."
+  },
+  "trunks": {
+    "P2_A": {
+      "lengths_mm": {
+        "P2_AN": 17.28003,
+        "P2_AP": 17.34303
+      },
+      "lengths_by_layer_mm": {
+        "1": 5.59535,
+        "3": 10.74937,
+        "4": 18.27834
+      },
+      "skew_mil": 2.4801,
+      "barrel_lengths_mm": {
+        "P2_AN": 1.6274,
+        "P2_AP": 1.6274
+      },
+      "transitions_layers_xy_mm": {
+        "P2_AN": [
+          [
+            1,
+            3,
+            30.120001,
+            17.78
+          ],
+          [
+            3,
+            4,
+            34.000001,
+            15.619001
+          ],
+          [
+            4,
+            1,
+            38.820001,
+            21.48
+          ]
+        ],
+        "P2_AP": [
+          [
+            1,
+            3,
+            30.64,
+            17.78
+          ],
+          [
+            3,
+            4,
+            34.571,
+            15.619001
+          ],
+          [
+            4,
+            1,
+            39.43,
+            21.52
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 2.4801,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ],
+        "3": [
+          5.0,
+          7.0
+        ],
+        "4": [
+          5.0
+        ]
+      },
+      "min_edge_gap_mil": 7.0831,
+      "vias": {
+        "P2_AN": 3,
+        "P2_AP": 3
+      },
+      "L2_or_L5_ground_projection_pct": 89.044,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {
+        "VCORE_1V1": 7.65287,
+        "AVDDH": 16.79123
+      },
+      "nearest_both_gnd_plane_via_mm": [
+        1.058,
+        0.6251,
+        1.1212,
+        0.6979,
+        1.2358,
+        0.7206
+      ]
+    },
+    "P2_B": {
+      "lengths_mm": {
+        "P2_BN": 15.51943,
+        "P2_BP": 15.56482
+      },
+      "lengths_by_layer_mm": {
+        "1": 11.18608,
+        "4": 15.46797,
+        "3": 4.43019
+      },
+      "skew_mil": 1.787,
+      "barrel_lengths_mm": {
+        "P2_BN": 1.6274,
+        "P2_BP": 1.6274
+      },
+      "transitions_layers_xy_mm": {
+        "P2_BN": [
+          [
+            1,
+            4,
+            29.08,
+            17.724999
+          ],
+          [
+            4,
+            3,
+            36.75,
+            17.82
+          ],
+          [
+            3,
+            1,
+            35.47,
+            21.72
+          ]
+        ],
+        "P2_BP": [
+          [
+            1,
+            4,
+            29.596001,
+            17.728001
+          ],
+          [
+            4,
+            1,
+            36.029999,
+            17.79
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 1.787,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ],
+        "4": [
+          5.0,
+          6.0
+        ],
+        "3": [
+          5.0
+        ]
+      },
+      "min_edge_gap_mil": 8.405,
+      "vias": {
+        "P2_BN": 3,
+        "P2_BP": 2
+      },
+      "L2_or_L5_ground_projection_pct": 89.623,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {
+        "AVDDH": 12.36322,
+        "VCORE_1V1": 3.8084
+      },
+      "nearest_both_gnd_plane_via_mm": [
+        0.6802,
+        0.6802,
+        0.6339,
+        0.9109,
+        0.5845
+      ]
+    },
+    "P2_C": {
+      "lengths_mm": {
+        "P2_CN": 10.0097,
+        "P2_CP": 10.14578
+      },
+      "lengths_by_layer_mm": {
+        "1": 20.15548
+      },
+      "skew_mil": 5.3573,
+      "barrel_lengths_mm": {
+        "P2_CN": 0,
+        "P2_CP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P2_CN": [],
+        "P2_CP": []
+      },
+      "skew_with_barrels_mil": 5.3573,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 8.6951,
+      "vias": {
+        "P2_CN": 1,
+        "P2_CP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 93.635,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        1.3924,
+        0.8997
+      ]
+    },
+    "P2_D": {
+      "lengths_mm": {
+        "P2_DN": 7.8159,
+        "P2_DP": 7.96502
+      },
+      "lengths_by_layer_mm": {
+        "1": 15.78091
+      },
+      "skew_mil": 5.8708,
+      "barrel_lengths_mm": {
+        "P2_DN": 0,
+        "P2_DP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P2_DN": [],
+        "P2_DP": []
+      },
+      "skew_with_barrels_mil": 5.8708,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 10.248,
+      "vias": {
+        "P2_DN": 1,
+        "P2_DP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 91.963,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.8782,
+        1.0
+      ]
+    },
+    "P3_A": {
+      "lengths_mm": {
+        "P3_AN": 10.49855,
+        "P3_AP": 10.34991
+      },
+      "lengths_by_layer_mm": {
+        "1": 20.84846
+      },
+      "skew_mil": 5.8517,
+      "barrel_lengths_mm": {
+        "P3_AN": 0,
+        "P3_AP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P3_AN": [],
+        "P3_AP": []
+      },
+      "skew_with_barrels_mil": 5.8517,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 7.8627,
+      "vias": {
+        "P3_AN": 1,
+        "P3_AP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 94.001,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.5187,
+        0.5197
+      ]
+    },
+    "P3_B": {
+      "lengths_mm": {
+        "P3_BN": 12.59391,
+        "P3_BP": 12.49436
+      },
+      "lengths_by_layer_mm": {
+        "1": 25.08826
+      },
+      "skew_mil": 3.9194,
+      "barrel_lengths_mm": {
+        "P3_BN": 0,
+        "P3_BP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P3_BN": [],
+        "P3_BP": []
+      },
+      "skew_with_barrels_mil": 3.9194,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 8.9762,
+      "vias": {
+        "P3_BN": 1,
+        "P3_BP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 94.943,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.6802,
+        1.2269
+      ]
+    },
+    "P3_C": {
+      "lengths_mm": {
+        "P3_CN": 17.17936,
+        "P3_CP": 17.12648
+      },
+      "lengths_by_layer_mm": {
+        "1": 34.30583
+      },
+      "skew_mil": 2.082,
+      "barrel_lengths_mm": {
+        "P3_CN": 0,
+        "P3_CP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P3_CN": [],
+        "P3_CP": []
+      },
+      "skew_with_barrels_mil": 2.082,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 7.8858,
+      "vias": {
+        "P3_CN": 1,
+        "P3_CP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 96.388,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.778,
+        0.8649
+      ]
+    },
+    "P3_D": {
+      "lengths_mm": {
+        "P3_DN": 19.09253,
+        "P3_DP": 19.09199
+      },
+      "lengths_by_layer_mm": {
+        "1": 6.57974,
+        "4": 31.60477
+      },
+      "skew_mil": 0.0213,
+      "barrel_lengths_mm": {
+        "P3_DN": 1.6274,
+        "P3_DP": 1.6274
+      },
+      "transitions_layers_xy_mm": {
+        "P3_DN": [
+          [
+            1,
+            4,
+            23.209999,
+            11.43
+          ],
+          [
+            4,
+            1,
+            13.059999,
+            21.879999
+          ]
+        ],
+        "P3_DP": [
+          [
+            1,
+            4,
+            23.299999,
+            12.039999
+          ],
+          [
+            4,
+            1,
+            13.470001,
+            20.829999
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 0.0213,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ],
+        "4": [
+          5.0
+        ]
+      },
+      "min_edge_gap_mil": 9.8544,
+      "vias": {
+        "P3_DN": 2,
+        "P3_DP": 2
+      },
+      "L2_or_L5_ground_projection_pct": 93.326,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {
+        "AVDDH": 29.47104
+      },
+      "nearest_both_gnd_plane_via_mm": [
+        1.1635,
+        0.9733,
+        0.55,
+        1.2612
+      ]
+    },
+    "P4_A": {
+      "lengths_mm": {
+        "P4_AN": 13.65041,
+        "P4_AP": 13.51325
+      },
+      "lengths_by_layer_mm": {
+        "1": 27.16366
+      },
+      "skew_mil": 5.3998,
+      "barrel_lengths_mm": {
+        "P4_AN": 0,
+        "P4_AP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P4_AN": [],
+        "P4_AP": []
+      },
+      "skew_with_barrels_mil": 5.3998,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 9.4606,
+      "vias": {
+        "P4_AN": 1,
+        "P4_AP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 95.208,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.5331,
+        0.8299
+      ]
+    },
+    "P4_B": {
+      "lengths_mm": {
+        "P4_BN": 11.73159,
+        "P4_BP": 11.87011
+      },
+      "lengths_by_layer_mm": {
+        "1": 23.6017
+      },
+      "skew_mil": 5.4538,
+      "barrel_lengths_mm": {
+        "P4_BN": 0,
+        "P4_BP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P4_BN": [],
+        "P4_BP": []
+      },
+      "skew_with_barrels_mil": 5.4538,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 9.4606,
+      "vias": {
+        "P4_BN": 1,
+        "P4_BP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 94.725,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.9001,
+        0.8001
+      ]
+    },
+    "P4_C": {
+      "lengths_mm": {
+        "P4_CN": 9.82028,
+        "P4_CP": 9.95881
+      },
+      "lengths_by_layer_mm": {
+        "1": 19.7791
+      },
+      "skew_mil": 5.4539,
+      "barrel_lengths_mm": {
+        "P4_CN": 0,
+        "P4_CP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P4_CN": [],
+        "P4_CP": []
+      },
+      "skew_with_barrels_mil": 5.4539,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5
+        ]
+      },
+      "min_edge_gap_mil": 9.5329,
+      "vias": {
+        "P4_CN": 1,
+        "P4_CP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 93.489,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        0.6802,
+        1.1329
+      ]
+    },
+    "P4_D": {
+      "lengths_mm": {
+        "P4_DN": 8.90901,
+        "P4_DP": 9.04754
+      },
+      "lengths_by_layer_mm": {
+        "1": 17.95656
+      },
+      "skew_mil": 5.4539,
+      "barrel_lengths_mm": {
+        "P4_DN": 0,
+        "P4_DP": 0
+      },
+      "transitions_layers_xy_mm": {
+        "P4_DN": [],
+        "P4_DP": []
+      },
+      "skew_with_barrels_mil": 5.4539,
+      "widths_by_layer_mil": {
+        "1": [
+          5.5,
+          6.1
+        ]
+      },
+      "min_edge_gap_mil": 9.233,
+      "vias": {
+        "P4_DN": 1,
+        "P4_DP": 1
+      },
+      "L2_or_L5_ground_projection_pct": 93.079,
+      "uncovered_except_own_via_mm": 0.0,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": [
+        1.0039,
+        0.6804
+      ]
+    },
+    "RJ2_A": {
+      "lengths_mm": {
+        "$1N31": 23.10435,
+        "$1N32": 22.99729
+      },
+      "lengths_by_layer_mm": {
+        "4": 43.23595,
+        "1": 2.86568
+      },
+      "skew_mil": 4.215,
+      "barrel_lengths_mm": {
+        "$1N31": 0.8137,
+        "$1N32": 0.8137
+      },
+      "transitions_layers_xy_mm": {
+        "$1N31": [
+          [
+            4,
+            1,
+            21.65,
+            33.860001
+          ]
+        ],
+        "$1N32": [
+          [
+            4,
+            1,
+            22.250001,
+            33.860001
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 4.215,
+      "widths_by_layer_mil": {
+        "4": [
+          7.0,
+          7.75,
+          8.25
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.5046,
+      "vias": {
+        "$1N31": 1,
+        "$1N32": 1
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 44.2295,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ2_B": {
+      "lengths_mm": {
+        "$1N29": 23.70197,
+        "$1N30": 23.73047
+      },
+      "lengths_by_layer_mm": {
+        "3": 44.56676,
+        "1": 2.86568
+      },
+      "skew_mil": 1.1222,
+      "barrel_lengths_mm": {
+        "$1N29": 0.6897,
+        "$1N30": 0.6897
+      },
+      "transitions_layers_xy_mm": {
+        "$1N29": [
+          [
+            3,
+            1,
+            18.650001,
+            33.860001
+          ]
+        ],
+        "$1N30": [
+          [
+            3,
+            1,
+            19.25,
+            33.860001
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 1.1222,
+      "widths_by_layer_mil": {
+        "3": [
+          7.0,
+          7.75,
+          8.25
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.5046,
+      "vias": {
+        "$1N29": 1,
+        "$1N30": 1
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 45.5649,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ2_C": {
+      "lengths_mm": {
+        "$1N27": 19.0581,
+        "$1N28": 18.99853
+      },
+      "lengths_by_layer_mm": {
+        "2": 35.19095,
+        "1": 2.86568
+      },
+      "skew_mil": 2.3454,
+      "barrel_lengths_mm": {
+        "$1N27": 0.1245,
+        "$1N28": 0.1245
+      },
+      "transitions_layers_xy_mm": {
+        "$1N27": [
+          [
+            2,
+            1,
+            15.649999,
+            33.860001
+          ]
+        ],
+        "$1N28": [
+          [
+            2,
+            1,
+            16.250001,
+            33.860001
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 2.3454,
+      "widths_by_layer_mil": {
+        "2": [
+          7.0,
+          8.5,
+          9.0
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.2107,
+      "vias": {
+        "$1N27": 1,
+        "$1N28": 1
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 36.1523,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ2_D": {
+      "lengths_mm": {
+        "$1N25": 22.76408,
+        "$1N26": 22.71271
+      },
+      "lengths_by_layer_mm": {
+        "5": 42.61111,
+        "1": 2.86569
+      },
+      "skew_mil": 2.0226,
+      "barrel_lengths_mm": {
+        "$1N25": 1.3789,
+        "$1N26": 1.3789
+      },
+      "transitions_layers_xy_mm": {
+        "$1N25": [
+          [
+            5,
+            1,
+            12.65,
+            33.860001
+          ]
+        ],
+        "$1N26": [
+          [
+            5,
+            1,
+            13.249999,
+            33.860001
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 2.0226,
+      "widths_by_layer_mil": {
+        "5": [
+          7.0,
+          8.5,
+          9.0
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.2106,
+      "vias": {
+        "$1N25": 1,
+        "$1N26": 1
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 43.594,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ3_A": {
+      "lengths_mm": {
+        "$1N41": 8.81148,
+        "$1N42": 8.91992
+      },
+      "lengths_by_layer_mm": {
+        "1": 17.7314
+      },
+      "skew_mil": 4.269,
+      "barrel_lengths_mm": {
+        "$1N41": 0,
+        "$1N42": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N41": [],
+        "$1N42": []
+      },
+      "skew_with_barrels_mil": 4.269,
+      "widths_by_layer_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.2106,
+      "vias": {
+        "$1N41": 0,
+        "$1N42": 0
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 17.7314,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ3_B": {
+      "lengths_mm": {
+        "$1N43": 15.39453,
+        "$1N44": 15.39483
+      },
+      "lengths_by_layer_mm": {
+        "4": 27.92368,
+        "1": 2.86568
+      },
+      "skew_mil": 0.0119,
+      "barrel_lengths_mm": {
+        "$1N43": 0.8137,
+        "$1N44": 0.8137
+      },
+      "transitions_layers_xy_mm": {
+        "$1N43": [
+          [
+            4,
+            1,
+            36.400001,
+            33.860001
+          ]
+        ],
+        "$1N44": [
+          [
+            4,
+            1,
+            35.8,
+            33.860001
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 0.0119,
+      "widths_by_layer_mil": {
+        "4": [
+          7.0,
+          8.25,
+          8.75,
+          9.0
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.3356,
+      "vias": {
+        "$1N43": 1,
+        "$1N44": 1
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 28.9086,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ3_C": {
+      "lengths_mm": {
+        "$1N45": 9.64916,
+        "$1N46": 9.65508
+      },
+      "lengths_by_layer_mm": {
+        "1": 19.30423
+      },
+      "skew_mil": 0.2331,
+      "barrel_lengths_mm": {
+        "$1N45": 0,
+        "$1N46": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N45": [],
+        "$1N46": []
+      },
+      "skew_with_barrels_mil": 0.2331,
+      "widths_by_layer_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.2106,
+      "vias": {
+        "$1N45": 0,
+        "$1N46": 0
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 19.3042,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ3_D": {
+      "lengths_mm": {
+        "$1N47": 12.26195,
+        "$1N48": 12.2626
+      },
+      "lengths_by_layer_mm": {
+        "1": 24.52455
+      },
+      "skew_mil": 0.0255,
+      "barrel_lengths_mm": {
+        "$1N47": 0,
+        "$1N48": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N47": [],
+        "$1N48": []
+      },
+      "skew_with_barrels_mil": 0.0255,
+      "widths_by_layer_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.1159,
+      "vias": {
+        "$1N47": 0,
+        "$1N48": 0
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 24.5246,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ7_A": {
+      "lengths_mm": {
+        "$1N15": 6.77366,
+        "$1N16": 6.78401
+      },
+      "lengths_by_layer_mm": {
+        "1": 13.55767
+      },
+      "skew_mil": 0.4075,
+      "barrel_lengths_mm": {
+        "$1N15": 0,
+        "$1N16": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N15": [],
+        "$1N16": []
+      },
+      "skew_with_barrels_mil": 0.4075,
+      "widths_by_layer_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.2107,
+      "vias": {
+        "$1N15": 0,
+        "$1N16": 0
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 13.5577,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ7_B": {
+      "lengths_mm": {
+        "$1N13": 8.45553,
+        "$1N14": 8.45633
+      },
+      "lengths_by_layer_mm": {
+        "3": 13.84617,
+        "1": 3.06569
+      },
+      "skew_mil": 0.0314,
+      "barrel_lengths_mm": {
+        "$1N13": 0.6897,
+        "$1N14": 0.6897
+      },
+      "transitions_layers_xy_mm": {
+        "$1N13": [
+          [
+            3,
+            1,
+            5.589999,
+            11.2
+          ]
+        ],
+        "$1N14": [
+          [
+            3,
+            1,
+            5.589999,
+            11.799999
+          ]
+        ]
+      },
+      "skew_with_barrels_mil": 0.0314,
+      "widths_by_layer_mil": {
+        "3": [
+          6.0,
+          7.0,
+          8.5
+        ],
+        "1": [
+          8.5
+        ]
+      },
+      "min_edge_gap_mil": 6.8543,
+      "vias": {
+        "$1N13": 1,
+        "$1N14": 1
+      },
+      "L2_or_L5_ground_projection_pct": -0.0,
+      "uncovered_except_own_via_mm": 15.0097,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ7_C": {
+      "lengths_mm": {
+        "$1N11": 6.77366,
+        "$1N12": 6.78401
+      },
+      "lengths_by_layer_mm": {
+        "1": 13.55767
+      },
+      "skew_mil": 0.4075,
+      "barrel_lengths_mm": {
+        "$1N11": 0,
+        "$1N12": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N11": [],
+        "$1N12": []
+      },
+      "skew_with_barrels_mil": 0.4075,
+      "widths_by_layer_mil": {
+        "1": [
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.2107,
+      "vias": {
+        "$1N11": 0,
+        "$1N12": 0
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 13.5577,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    },
+    "RJ7_D": {
+      "lengths_mm": {
+        "$1N10": 6.43683,
+        "$1N9": 6.43603
+      },
+      "lengths_by_layer_mm": {
+        "1": 12.87286
+      },
+      "skew_mil": 0.0314,
+      "barrel_lengths_mm": {
+        "$1N10": 0,
+        "$1N9": 0
+      },
+      "transitions_layers_xy_mm": {
+        "$1N10": [],
+        "$1N9": []
+      },
+      "skew_with_barrels_mil": 0.0314,
+      "widths_by_layer_mil": {
+        "1": [
+          7.0,
+          8.5,
+          9.75
+        ]
+      },
+      "min_edge_gap_mil": 5.2106,
+      "vias": {
+        "$1N10": 0,
+        "$1N9": 0
+      },
+      "L2_or_L5_ground_projection_pct": 0.0,
+      "uncovered_except_own_via_mm": 12.8729,
+      "neighboring_supply_projection_mm": {},
+      "nearest_both_gnd_plane_via_mm": []
+    }
+  },
+  "method": "25 um centreline sample. Planar trunk lengths without ESD stub; separate nominal copper-centre barrel estimate, no connector pins or propagation time. Nodes merged within 36 um, vias 46 um for path length only. Ground coverage is a projection on L2 or L5, not proof of a return path. L3/L4 tracks may be closer to power copper. Cable side should NOT use system ground.",
+  "isolation_min_xy_mm": {
+    "cable_vs_system_same": 2.32355,
+    "cable_vs_system_cross": 1.80815,
+    "port_to_port_same": 1.57111,
+    "port_to_port_cross": 1.60318
+  },
+  "local_flags": []
+}
